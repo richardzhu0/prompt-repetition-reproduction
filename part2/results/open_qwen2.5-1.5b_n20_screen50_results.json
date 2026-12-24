@@ -1,0 +1,1893 @@
+[
+  {
+    "question_id": 0,
+    "correct_answer": "John Scott",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:11+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Sarah Nguyen",
+        "correct": false,
+        "raw": "Sarah Nguyen",
+        "new_token_ids": [
+          53083,
+          63161,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Sarah Nguyen",
+        "correct": false,
+        "raw": "Sarah Nguyen",
+        "new_token_ids": [
+          53083,
+          63161,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 1,
+    "correct_answer": "Jessica Hill",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:12+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Karen King",
+        "correct": false,
+        "raw": "Karen King",
+        "new_token_ids": [
+          93604,
+          6210,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Karen King",
+        "correct": false,
+        "raw": "Karen King",
+        "new_token_ids": [
+          93604,
+          6210,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 2,
+    "correct_answer": "Lisa Clark",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:13+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Richard Ramirez",
+        "correct": false,
+        "raw": "Richard Ramirez",
+        "new_token_ids": [
+          41215,
+          70993,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Lisa Clark",
+        "correct": true,
+        "raw": "Lisa Clark",
+        "new_token_ids": [
+          72749,
+          21304,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 3,
+    "correct_answer": "Mary Jones",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:14+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Daniel Lewis",
+        "correct": false,
+        "raw": "Daniel Lewis",
+        "new_token_ids": [
+          40586,
+          20607,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Daniel Lewis",
+        "correct": false,
+        "raw": "Daniel Lewis",
+        "new_token_ids": [
+          40586,
+          20607,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 4,
+    "correct_answer": "Karen Thompson",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:14+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Patricia Moore",
+        "correct": false,
+        "raw": "Patricia Moore",
+        "new_token_ids": [
+          27106,
+          45191,
+          20219,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Patricia Moore",
+        "correct": false,
+        "raw": "Patricia Moore",
+        "new_token_ids": [
+          27106,
+          45191,
+          20219,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 5,
+    "correct_answer": "Karen Clark",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:15+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Karen Clark",
+        "correct": true,
+        "raw": "Karen Clark",
+        "new_token_ids": [
+          93604,
+          21304,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Karen Clark",
+        "correct": true,
+        "raw": "Karen Clark",
+        "new_token_ids": [
+          93604,
+          21304,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 6,
+    "correct_answer": "Dorothy Johnson",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:15+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Karen Lee",
+        "correct": false,
+        "raw": "Karen Lee",
+        "new_token_ids": [
+          93604,
+          12066,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Karen Lee",
+        "correct": false,
+        "raw": "Karen Lee",
+        "new_token_ids": [
+          93604,
+          12066,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 7,
+    "correct_answer": "Donna Harris",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:16+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Nancy Lee",
+        "correct": false,
+        "raw": "Nancy Lee",
+        "new_token_ids": [
+          45,
+          6572,
+          12066,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Nancy Lee",
+        "correct": false,
+        "raw": "Nancy Lee",
+        "new_token_ids": [
+          45,
+          6572,
+          12066,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 8,
+    "correct_answer": "Charles Martinez",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:17+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "David Thomas",
+        "correct": false,
+        "raw": "David Thomas",
+        "new_token_ids": [
+          22286,
+          11108,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Sarah Martin",
+        "correct": false,
+        "raw": "Sarah Martin",
+        "new_token_ids": [
+          53083,
+          11565,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 9,
+    "correct_answer": "Nancy Garcia",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:17+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Mary Taylor",
+        "correct": false,
+        "raw": "Mary Taylor",
+        "new_token_ids": [
+          41484,
+          16439,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Mary Taylor",
+        "correct": false,
+        "raw": "Mary Taylor",
+        "new_token_ids": [
+          41484,
+          16439,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 10,
+    "correct_answer": "Dorothy Harris",
+    "duplicate_target": false,
+    "query_tokens": 77,
+    "filler_words": 62,
+    "filler_tokens": 77,
+    "timestamp_utc": "2026-12-14T06:28:18+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Karen Lee",
+        "correct": false,
+        "raw": "Karen Lee",
+        "new_token_ids": [
+          93604,
+          12066,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 112
+      },
+      "C2": {
+        "answer": "Karen Lee",
+        "correct": false,
+        "raw": "Karen Lee",
+        "new_token_ids": [
+          93604,
+          12066,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 189
+      }
+    }
+  },
+  {
+    "question_id": 11,
+    "correct_answer": "Dorothy Thompson",
+    "duplicate_target": false,
+    "query_tokens": 77,
+    "filler_words": 62,
+    "filler_tokens": 77,
+    "timestamp_utc": "2026-12-14T06:28:19+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Jennifer Anderson",
+        "correct": false,
+        "raw": "Jennifer Anderson",
+        "new_token_ids": [
+          71426,
+          20642,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 112
+      },
+      "C2": {
+        "answer": "Jennifer Anderson",
+        "correct": false,
+        "raw": "Jennifer Anderson",
+        "new_token_ids": [
+          71426,
+          20642,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 189
+      }
+    }
+  },
+  {
+    "question_id": 12,
+    "correct_answer": "Nancy Flores",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:19+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Karen Garcia",
+        "correct": false,
+        "raw": "Karen Garcia",
+        "new_token_ids": [
+          93604,
+          37710,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Karen Garcia",
+        "correct": false,
+        "raw": "Karen Garcia",
+        "new_token_ids": [
+          93604,
+          37710,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 13,
+    "correct_answer": "Margaret Jackson",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:20+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Richard Davis",
+        "correct": false,
+        "raw": "Richard Davis",
+        "new_token_ids": [
+          41215,
+          16782,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Patricia Robinson",
+        "correct": false,
+        "raw": "Patricia Robinson",
+        "new_token_ids": [
+          27106,
+          45191,
+          27181,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 14,
+    "correct_answer": "Michael Martinez",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:21+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Kenneth Nguyen",
+        "correct": false,
+        "raw": "Kenneth Nguyen",
+        "new_token_ids": [
+          88634,
+          769,
+          63161,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Susan Robinson",
+        "correct": false,
+        "raw": "Susan Robinson",
+        "new_token_ids": [
+          85283,
+          27181,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 15,
+    "correct_answer": "Anthony Lopez",
+    "duplicate_target": false,
+    "query_tokens": 77,
+    "filler_words": 62,
+    "filler_tokens": 77,
+    "timestamp_utc": "2026-12-14T06:28:22+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Donna Lee",
+        "correct": false,
+        "raw": "Donna Lee",
+        "new_token_ids": [
+          8002,
+          3376,
+          12066,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 112
+      },
+      "C2": {
+        "answer": "Lisa Lewis",
+        "correct": false,
+        "raw": "Lisa Lewis",
+        "new_token_ids": [
+          72749,
+          20607,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 189
+      }
+    }
+  },
+  {
+    "question_id": 16,
+    "correct_answer": "Margaret Garcia",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:23+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Ashley Harris",
+        "correct": false,
+        "raw": "Ashley Harris",
+        "new_token_ids": [
+          52756,
+          3179,
+          21071,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Richard Allen",
+        "correct": false,
+        "raw": "Richard Allen",
+        "new_token_ids": [
+          41215,
+          20060,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 17,
+    "correct_answer": "Lisa Rodriguez",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:24+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Emily King",
+        "correct": false,
+        "raw": "Emily King",
+        "new_token_ids": [
+          84048,
+          6210,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Emily King",
+        "correct": false,
+        "raw": "Emily King",
+        "new_token_ids": [
+          84048,
+          6210,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 18,
+    "correct_answer": "Joseph White",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:24+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Joseph White",
+        "correct": true,
+        "raw": "Joseph White",
+        "new_token_ids": [
+          60660,
+          5807,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Kenneth Lee",
+        "correct": false,
+        "raw": "Kenneth Lee",
+        "new_token_ids": [
+          88634,
+          769,
+          12066,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 19,
+    "correct_answer": "Sandra Jackson",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:25+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Joseph Gonzalez",
+        "correct": false,
+        "raw": "Joseph Gonzalez",
+        "new_token_ids": [
+          60660,
+          51086,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Nancy Johnson",
+        "correct": false,
+        "raw": "Nancy Johnson",
+        "new_token_ids": [
+          45,
+          6572,
+          11351,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 20,
+    "correct_answer": "Daniel Lewis",
+    "duplicate_target": false,
+    "query_tokens": 78,
+    "filler_words": 63,
+    "filler_tokens": 78,
+    "timestamp_utc": "2026-12-14T06:28:26+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Karen Wilson",
+        "correct": false,
+        "raw": "Karen Wilson",
+        "new_token_ids": [
+          93604,
+          17426,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 113
+      },
+      "C2": {
+        "answer": "Karen Wilson",
+        "correct": false,
+        "raw": "Karen Wilson",
+        "new_token_ids": [
+          93604,
+          17426,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 191
+      }
+    }
+  },
+  {
+    "question_id": 21,
+    "correct_answer": "Betty Williams",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:28+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Thomas Lee",
+        "correct": false,
+        "raw": "Thomas Lee",
+        "new_token_ids": [
+          41393,
+          12066,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Thomas Lee",
+        "correct": false,
+        "raw": "Thomas Lee",
+        "new_token_ids": [
+          41393,
+          12066,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 22,
+    "correct_answer": "Andrew Jackson",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:29+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Joseph Torres",
+        "correct": false,
+        "raw": "Joseph Torres",
+        "new_token_ids": [
+          60660,
+          54407,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Lisa Wilson",
+        "correct": false,
+        "raw": "Lisa Wilson",
+        "new_token_ids": [
+          72749,
+          17426,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 23,
+    "correct_answer": "Richard Lopez",
+    "duplicate_target": false,
+    "query_tokens": 77,
+    "filler_words": 62,
+    "filler_tokens": 77,
+    "timestamp_utc": "2026-12-14T06:28:30+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Richard Lopez",
+        "correct": true,
+        "raw": "Richard Lopez",
+        "new_token_ids": [
+          41215,
+          44215,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 112
+      },
+      "C2": {
+        "answer": "Barbara Thomas",
+        "correct": false,
+        "raw": "Barbara Thomas",
+        "new_token_ids": [
+          3428,
+          24095,
+          11108,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 189
+      }
+    }
+  },
+  {
+    "question_id": 24,
+    "correct_answer": "Kenneth Clark",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:31+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Susan White",
+        "correct": false,
+        "raw": "Susan White",
+        "new_token_ids": [
+          85283,
+          5807,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Sandra Sanchez",
+        "correct": false,
+        "raw": "Sandra Sanchez",
+        "new_token_ids": [
+          50,
+          23274,
+          47154,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 25,
+    "correct_answer": "Michael Scott",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:32+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Linda Garcia",
+        "correct": false,
+        "raw": "Linda Garcia",
+        "new_token_ids": [
+          43,
+          17416,
+          37710,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Linda Garcia",
+        "correct": false,
+        "raw": "Linda Garcia",
+        "new_token_ids": [
+          43,
+          17416,
+          37710,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 26,
+    "correct_answer": "Michael Smith",
+    "duplicate_target": false,
+    "query_tokens": 77,
+    "filler_words": 62,
+    "filler_tokens": 77,
+    "timestamp_utc": "2026-12-14T06:28:33+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Karen White",
+        "correct": false,
+        "raw": "Karen White",
+        "new_token_ids": [
+          93604,
+          5807,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 112
+      },
+      "C2": {
+        "answer": "Karen White",
+        "correct": false,
+        "raw": "Karen White",
+        "new_token_ids": [
+          93604,
+          5807,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 189
+      }
+    }
+  },
+  {
+    "question_id": 27,
+    "correct_answer": "David Allen",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:34+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Donna Hill",
+        "correct": false,
+        "raw": "Donna Hill",
+        "new_token_ids": [
+          8002,
+          3376,
+          8108,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Donna Hill",
+        "correct": false,
+        "raw": "Donna Hill",
+        "new_token_ids": [
+          8002,
+          3376,
+          8108,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 28,
+    "correct_answer": "Richard Rodriguez",
+    "duplicate_target": false,
+    "query_tokens": 77,
+    "filler_words": 62,
+    "filler_tokens": 77,
+    "timestamp_utc": "2026-12-14T06:28:35+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Patricia Lewis",
+        "correct": false,
+        "raw": "Patricia Lewis",
+        "new_token_ids": [
+          27106,
+          45191,
+          20607,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 112
+      },
+      "C2": {
+        "answer": "Patricia Lewis",
+        "correct": false,
+        "raw": "Patricia Lewis",
+        "new_token_ids": [
+          27106,
+          45191,
+          20607,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 189
+      }
+    }
+  },
+  {
+    "question_id": 29,
+    "correct_answer": "Richard Jackson",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:35+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Jennifer Martin",
+        "correct": false,
+        "raw": "Jennifer Martin",
+        "new_token_ids": [
+          71426,
+          11565,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Jennifer Martin",
+        "correct": false,
+        "raw": "Jennifer Martin",
+        "new_token_ids": [
+          71426,
+          11565,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 30,
+    "correct_answer": "Nancy Wright",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:36+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Nancy Wright",
+        "correct": true,
+        "raw": "Nancy Wright",
+        "new_token_ids": [
+          45,
+          6572,
+          26741,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Betty Young",
+        "correct": false,
+        "raw": "Betty Young",
+        "new_token_ids": [
+          56199,
+          1881,
+          13263,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 31,
+    "correct_answer": "Mary Thomas",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:37+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Karen Young",
+        "correct": false,
+        "raw": "Karen Young",
+        "new_token_ids": [
+          93604,
+          13263,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Karen Young",
+        "correct": false,
+        "raw": "Karen Young",
+        "new_token_ids": [
+          93604,
+          13263,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 32,
+    "correct_answer": "Margaret Torres",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:38+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Jennifer Wilson",
+        "correct": false,
+        "raw": "Jennifer Wilson",
+        "new_token_ids": [
+          71426,
+          17426,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Jennifer Wilson",
+        "correct": false,
+        "raw": "Jennifer Wilson",
+        "new_token_ids": [
+          71426,
+          17426,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 33,
+    "correct_answer": "David Ramirez",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:39+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Donna Hill",
+        "correct": false,
+        "raw": "Donna Hill",
+        "new_token_ids": [
+          8002,
+          3376,
+          8108,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Donna Hill",
+        "correct": false,
+        "raw": "Donna Hill",
+        "new_token_ids": [
+          8002,
+          3376,
+          8108,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 34,
+    "correct_answer": "Sandra Thomas",
+    "duplicate_target": false,
+    "query_tokens": 77,
+    "filler_words": 62,
+    "filler_tokens": 77,
+    "timestamp_utc": "2026-12-14T06:28:40+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Jennifer Smith",
+        "correct": false,
+        "raw": "Jennifer Smith",
+        "new_token_ids": [
+          71426,
+          9082,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 112
+      },
+      "C2": {
+        "answer": "Susan Young",
+        "correct": false,
+        "raw": "Susan Young",
+        "new_token_ids": [
+          85283,
+          13263,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 189
+      }
+    }
+  },
+  {
+    "question_id": 35,
+    "correct_answer": "Joseph Smith",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:41+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "David Nguyen",
+        "correct": false,
+        "raw": "David Nguyen",
+        "new_token_ids": [
+          22286,
+          63161,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "David Nguyen",
+        "correct": false,
+        "raw": "David Nguyen",
+        "new_token_ids": [
+          22286,
+          63161,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 36,
+    "correct_answer": "Mary Thompson",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:42+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Kimberly Johnson",
+        "correct": false,
+        "raw": "Kimberly Johnson",
+        "new_token_ids": [
+          48336,
+          652,
+          398,
+          11351,
+          151645
+        ],
+        "n_new_tokens": 5,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Dorothy Gonzalez",
+        "correct": false,
+        "raw": "Dorothy Gonzalez",
+        "new_token_ids": [
+          35,
+          269,
+          28571,
+          51086,
+          151645
+        ],
+        "n_new_tokens": 5,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 37,
+    "correct_answer": "Susan Hernandez",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:43+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Sandra Harris",
+        "correct": false,
+        "raw": "Sandra Harris",
+        "new_token_ids": [
+          50,
+          23274,
+          21071,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Richard Walker",
+        "correct": false,
+        "raw": "Richard Walker",
+        "new_token_ids": [
+          41215,
+          22278,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 38,
+    "correct_answer": "David Thompson",
+    "duplicate_target": false,
+    "query_tokens": 77,
+    "filler_words": 62,
+    "filler_tokens": 77,
+    "timestamp_utc": "2026-12-14T06:28:44+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "David Thompson",
+        "correct": true,
+        "raw": "David Thompson",
+        "new_token_ids": [
+          22286,
+          25164,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 112
+      },
+      "C2": {
+        "answer": "Ashley Brown",
+        "correct": false,
+        "raw": "Ashley Brown",
+        "new_token_ids": [
+          52756,
+          3179,
+          10471,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 189
+      }
+    }
+  },
+  {
+    "question_id": 39,
+    "correct_answer": "Richard Anderson",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:44+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Andrew White",
+        "correct": false,
+        "raw": "Andrew White",
+        "new_token_ids": [
+          40498,
+          5807,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Nancy King",
+        "correct": false,
+        "raw": "Nancy King",
+        "new_token_ids": [
+          45,
+          6572,
+          6210,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 40,
+    "correct_answer": "Ashley Hill",
+    "duplicate_target": false,
+    "query_tokens": 77,
+    "filler_words": 62,
+    "filler_tokens": 77,
+    "timestamp_utc": "2026-12-14T06:28:45+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Elizabeth Nguyen",
+        "correct": false,
+        "raw": "Elizabeth Nguyen",
+        "new_token_ids": [
+          75537,
+          63161,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 112
+      },
+      "C2": {
+        "answer": "Elizabeth Nguyen",
+        "correct": false,
+        "raw": "Elizabeth Nguyen",
+        "new_token_ids": [
+          75537,
+          63161,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 189
+      }
+    }
+  },
+  {
+    "question_id": 41,
+    "correct_answer": "Daniel Torres",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:46+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Donna Ramirez",
+        "correct": false,
+        "raw": "Donna Ramirez",
+        "new_token_ids": [
+          8002,
+          3376,
+          70993,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Jessica Sanchez",
+        "correct": false,
+        "raw": "Jessica Sanchez",
+        "new_token_ids": [
+          78990,
+          47154,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 42,
+    "correct_answer": "Richard Young",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:47+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Donna Davis",
+        "correct": false,
+        "raw": "Donna Davis",
+        "new_token_ids": [
+          8002,
+          3376,
+          16782,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Donna Davis",
+        "correct": false,
+        "raw": "Donna Davis",
+        "new_token_ids": [
+          8002,
+          3376,
+          16782,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 43,
+    "correct_answer": "Margaret King",
+    "duplicate_target": false,
+    "query_tokens": 77,
+    "filler_words": 62,
+    "filler_tokens": 77,
+    "timestamp_utc": "2026-12-14T06:28:48+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Daniel Allen",
+        "correct": false,
+        "raw": "Daniel Allen",
+        "new_token_ids": [
+          40586,
+          20060,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 112
+      },
+      "C2": {
+        "answer": "Daniel Allen",
+        "correct": false,
+        "raw": "Daniel Allen",
+        "new_token_ids": [
+          40586,
+          20060,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 189
+      }
+    }
+  },
+  {
+    "question_id": 44,
+    "correct_answer": "Robert Nguyen",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:49+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Kimberly Walker",
+        "correct": false,
+        "raw": "Kimberly Walker",
+        "new_token_ids": [
+          48336,
+          652,
+          398,
+          22278,
+          151645
+        ],
+        "n_new_tokens": 5,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Karen Nguyen",
+        "correct": false,
+        "raw": "Karen Nguyen",
+        "new_token_ids": [
+          93604,
+          63161,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 45,
+    "correct_answer": "Mary Scott",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:50+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Barbara Clark",
+        "correct": false,
+        "raw": "Barbara Clark",
+        "new_token_ids": [
+          3428,
+          24095,
+          21304,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "William Lopez",
+        "correct": false,
+        "raw": "William Lopez",
+        "new_token_ids": [
+          44787,
+          44215,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 46,
+    "correct_answer": "Mary Allen",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:51+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Patricia Williams",
+        "correct": false,
+        "raw": "Patricia Williams",
+        "new_token_ids": [
+          27106,
+          45191,
+          13612,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Patricia Williams",
+        "correct": false,
+        "raw": "Patricia Williams",
+        "new_token_ids": [
+          27106,
+          45191,
+          13612,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 47,
+    "correct_answer": "Michael Scott",
+    "duplicate_target": false,
+    "query_tokens": 77,
+    "filler_words": 62,
+    "filler_tokens": 77,
+    "timestamp_utc": "2026-12-14T06:28:51+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Donna Taylor",
+        "correct": false,
+        "raw": "Donna Taylor",
+        "new_token_ids": [
+          8002,
+          3376,
+          16439,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 112
+      },
+      "C2": {
+        "answer": "Donna Taylor",
+        "correct": false,
+        "raw": "Donna Taylor",
+        "new_token_ids": [
+          8002,
+          3376,
+          16439,
+          151645
+        ],
+        "n_new_tokens": 4,
+        "stopped_at_eos": true,
+        "prompt_tokens": 189
+      }
+    }
+  },
+  {
+    "question_id": 48,
+    "correct_answer": "Dorothy Martinez",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:52+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Robert Anderson",
+        "correct": false,
+        "raw": "Robert Anderson",
+        "new_token_ids": [
+          34532,
+          20642,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Robert Wilson",
+        "correct": false,
+        "raw": "Robert Wilson",
+        "new_token_ids": [
+          34532,
+          17426,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  },
+  {
+    "question_id": 49,
+    "correct_answer": "Lisa Hernandez",
+    "duplicate_target": false,
+    "query_tokens": 76,
+    "filler_words": 61,
+    "filler_tokens": 76,
+    "timestamp_utc": "2026-12-14T06:28:53+00:00",
+    "conditions": {
+      "C0": {
+        "answer": "Kimberly Lopez",
+        "correct": false,
+        "raw": "Kimberly Lopez",
+        "new_token_ids": [
+          48336,
+          652,
+          398,
+          44215,
+          151645
+        ],
+        "n_new_tokens": 5,
+        "stopped_at_eos": true,
+        "prompt_tokens": 111
+      },
+      "C2": {
+        "answer": "Emily Walker",
+        "correct": false,
+        "raw": "Emily Walker",
+        "new_token_ids": [
+          84048,
+          22278,
+          151645
+        ],
+        "n_new_tokens": 3,
+        "stopped_at_eos": true,
+        "prompt_tokens": 187
+      }
+    }
+  }
+]

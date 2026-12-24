@@ -1,0 +1,317 @@
+{
+  "n_questions": 300,
+  "task": {
+    "keep": 50,
+    "position": 25,
+    "question": "What's the 25th name?",
+    "tag": ""
+  },
+  "alpha": 0.1,
+  "min_gain": 0.05,
+  "run_info": null,
+  "conditions": {
+    "C0": {
+      "prompt": "NQ",
+      "correct": 5,
+      "n": 300,
+      "accuracy": 0.016666666666666666,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C1": {
+      "prompt": "QN",
+      "correct": 9,
+      "n": 300,
+      "accuracy": 0.03,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C2": {
+      "prompt": "NQNQ",
+      "correct": 3,
+      "n": 300,
+      "accuracy": 0.01,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C3": {
+      "prompt": "QNQN",
+      "correct": 5,
+      "n": 300,
+      "accuracy": 0.016666666666666666,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C4": {
+      "prompt": "NQF",
+      "correct": 8,
+      "n": 300,
+      "accuracy": 0.02666666666666667,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C5": {
+      "prompt": "FNQ",
+      "correct": 10,
+      "n": 300,
+      "accuracy": 0.03333333333333333,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C6": {
+      "prompt": "NQQ",
+      "correct": 10,
+      "n": 300,
+      "accuracy": 0.03333333333333333,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C7": {
+      "prompt": "NQN",
+      "correct": 4,
+      "n": 300,
+      "accuracy": 0.013333333333333334,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    }
+  },
+  "conditions_part1_questions": {
+    "C0": {
+      "prompt": "NQ",
+      "correct": 1,
+      "n": 75,
+      "accuracy": 0.013333333333333334,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C1": {
+      "prompt": "QN",
+      "correct": 0,
+      "n": 75,
+      "accuracy": 0.0,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C2": {
+      "prompt": "NQNQ",
+      "correct": 1,
+      "n": 75,
+      "accuracy": 0.013333333333333334,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C3": {
+      "prompt": "QNQN",
+      "correct": 2,
+      "n": 75,
+      "accuracy": 0.02666666666666667,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C4": {
+      "prompt": "NQF",
+      "correct": 1,
+      "n": 75,
+      "accuracy": 0.013333333333333334,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C5": {
+      "prompt": "FNQ",
+      "correct": 1,
+      "n": 75,
+      "accuracy": 0.013333333333333334,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C6": {
+      "prompt": "NQQ",
+      "correct": 1,
+      "n": 75,
+      "accuracy": 0.013333333333333334,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C7": {
+      "prompt": "NQN",
+      "correct": 0,
+      "n": 75,
+      "accuracy": 0.0,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    }
+  },
+  "main_test": {
+    "a": "C2",
+    "b": "C0",
+    "a_only_correct": 2,
+    "b_only_correct": 4,
+    "p_raw": 0.6875,
+    "gain": -0.006666666666666666,
+    "gain_questions": -2,
+    "min_gain_questions": 15,
+    "clear_gain": false
+  },
+  "secondary_comparisons": [
+    {
+      "a": "C1",
+      "b": "C0",
+      "a_only_correct": 8,
+      "b_only_correct": 4,
+      "p_raw": 0.3876953125,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.013333333333333332
+    },
+    {
+      "a": "C2",
+      "b": "C0",
+      "a_only_correct": 2,
+      "b_only_correct": 4,
+      "p_raw": 0.6875,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": -0.006666666666666666
+    },
+    {
+      "a": "C3",
+      "b": "C0",
+      "a_only_correct": 3,
+      "b_only_correct": 3,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C4",
+      "b": "C0",
+      "a_only_correct": 8,
+      "b_only_correct": 5,
+      "p_raw": 0.5810546875,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.010000000000000002
+    },
+    {
+      "a": "C5",
+      "b": "C0",
+      "a_only_correct": 5,
+      "b_only_correct": 0,
+      "p_raw": 0.0625,
+      "p_holm": 0.8125,
+      "significant_holm": false,
+      "accuracy_diff": 0.016666666666666666
+    },
+    {
+      "a": "C6",
+      "b": "C0",
+      "a_only_correct": 5,
+      "b_only_correct": 0,
+      "p_raw": 0.0625,
+      "p_holm": 0.8125,
+      "significant_holm": false,
+      "accuracy_diff": 0.016666666666666666
+    },
+    {
+      "a": "C7",
+      "b": "C0",
+      "a_only_correct": 4,
+      "b_only_correct": 5,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": -0.0033333333333333322
+    },
+    {
+      "a": "C1",
+      "b": "C2",
+      "a_only_correct": 9,
+      "b_only_correct": 3,
+      "p_raw": 0.14599609375,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.019999999999999997
+    },
+    {
+      "a": "C3",
+      "b": "C2",
+      "a_only_correct": 4,
+      "b_only_correct": 2,
+      "p_raw": 0.6875,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.006666666666666666
+    },
+    {
+      "a": "C4",
+      "b": "C2",
+      "a_only_correct": 8,
+      "b_only_correct": 3,
+      "p_raw": 0.2265625,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.01666666666666667
+    },
+    {
+      "a": "C5",
+      "b": "C2",
+      "a_only_correct": 9,
+      "b_only_correct": 2,
+      "p_raw": 0.0654296875,
+      "p_holm": 0.8125,
+      "significant_holm": false,
+      "accuracy_diff": 0.02333333333333333
+    },
+    {
+      "a": "C6",
+      "b": "C2",
+      "a_only_correct": 9,
+      "b_only_correct": 2,
+      "p_raw": 0.0654296875,
+      "p_holm": 0.8125,
+      "significant_holm": false,
+      "accuracy_diff": 0.02333333333333333
+    },
+    {
+      "a": "C7",
+      "b": "C2",
+      "a_only_correct": 4,
+      "b_only_correct": 3,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.003333333333333334
+    }
+  ],
+  "duplicate_target_question_ids": [
+    7,
+    13,
+    25,
+    101,
+    105,
+    122,
+    160,
+    177,
+    206,
+    215,
+    249,
+    298
+  ]
+}

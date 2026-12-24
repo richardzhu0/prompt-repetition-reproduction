@@ -1,0 +1,239 @@
+{
+  "n_questions": 5,
+  "alpha": 0.1,
+  "min_gain": 0.05,
+  "run_info": {
+    "model": "Qwen2.5-1.5B-Instruct",
+    "model_dir": "/Users/richardzhu/models/Qwen2.5-1.5B-Instruct-ms",
+    "device": "mps",
+    "dtype": "float32",
+    "attn_implementation": "eager",
+    "torch": "2.15.0",
+    "transformers": "5.27.1",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 30,
+      "repetition_penalty": 1.0
+    },
+    "system_prompt": "Output only the name. No explanation, no punctuation, no list number, no position, just the name.",
+    "prompt_format": "System prompt in the system message, condition prompt in the user message, Qwen chat template applied with add_generation_prompt=True."
+  },
+  "conditions": {
+    "C0": {
+      "prompt": "NQ",
+      "correct": 0,
+      "n": 5,
+      "accuracy": 0.0,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C1": {
+      "prompt": "QN",
+      "correct": 0,
+      "n": 5,
+      "accuracy": 0.0,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C2": {
+      "prompt": "NQNQ",
+      "correct": 0,
+      "n": 5,
+      "accuracy": 0.0,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C3": {
+      "prompt": "QNQN",
+      "correct": 0,
+      "n": 5,
+      "accuracy": 0.0,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C4": {
+      "prompt": "NQF",
+      "correct": 0,
+      "n": 5,
+      "accuracy": 0.0,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C5": {
+      "prompt": "FNQ",
+      "correct": 0,
+      "n": 5,
+      "accuracy": 0.0,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C6": {
+      "prompt": "NQQ",
+      "correct": 0,
+      "n": 5,
+      "accuracy": 0.0,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    },
+    "C7": {
+      "prompt": "NQN",
+      "correct": 0,
+      "n": 5,
+      "accuracy": 0.0,
+      "none": 0,
+      "blocked": 0,
+      "hit_token_cap": 0
+    }
+  },
+  "conditions_part1_questions": null,
+  "main_test": {
+    "a": "C2",
+    "b": "C0",
+    "a_only_correct": 0,
+    "b_only_correct": 0,
+    "p_raw": 1.0,
+    "gain": 0.0,
+    "clear_gain": false
+  },
+  "secondary_comparisons": [
+    {
+      "a": "C1",
+      "b": "C0",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C2",
+      "b": "C0",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C3",
+      "b": "C0",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C4",
+      "b": "C0",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C5",
+      "b": "C0",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C6",
+      "b": "C0",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C7",
+      "b": "C0",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C1",
+      "b": "C2",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C3",
+      "b": "C2",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C4",
+      "b": "C2",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C5",
+      "b": "C2",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C6",
+      "b": "C2",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C7",
+      "b": "C2",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    }
+  ],
+  "duplicate_target_question_ids": []
+}

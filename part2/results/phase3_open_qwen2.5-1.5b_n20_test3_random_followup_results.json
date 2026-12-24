@@ -1,0 +1,153 @@
+[
+  {
+    "question_id": 0,
+    "correct_answer": "John Scott",
+    "conditions": {
+      "C2-block-random-seed2": {
+        "raw": "Sarah Nguyen",
+        "answer": "Sarah Nguyen",
+        "correct": false,
+        "new_token_ids": [
+          53083,
+          63161,
+          151645
+        ],
+        "hidden_copy1_tokens": [
+          37,
+          39,
+          50,
+          52,
+          59,
+          61,
+          71,
+          75,
+          90
+        ],
+        "n_near_tokens": 3
+      },
+      "C2-block-random-far": {
+        "raw": "Sarah Nguyen",
+        "answer": "Sarah Nguyen",
+        "correct": false,
+        "new_token_ids": [
+          53083,
+          63161,
+          151645
+        ],
+        "hidden_copy1_tokens": [
+          37,
+          38,
+          43,
+          45,
+          56,
+          73,
+          76,
+          77,
+          94
+        ],
+        "n_near_tokens": 0
+      }
+    }
+  },
+  {
+    "question_id": 1,
+    "correct_answer": "Jessica Hill",
+    "conditions": {
+      "C2-block-random-seed2": {
+        "raw": "Karen King",
+        "answer": "Karen King",
+        "correct": false,
+        "new_token_ids": [
+          93604,
+          6210,
+          151645
+        ],
+        "hidden_copy1_tokens": [
+          38,
+          41,
+          42,
+          55,
+          60,
+          63,
+          68,
+          92,
+          96
+        ],
+        "n_near_tokens": 3
+      },
+      "C2-block-random-far": {
+        "raw": "Sandra Taylor",
+        "answer": "Sandra Taylor",
+        "correct": false,
+        "new_token_ids": [
+          50,
+          23274,
+          16439,
+          151645
+        ],
+        "hidden_copy1_tokens": [
+          40,
+          42,
+          47,
+          55,
+          77,
+          79,
+          87,
+          88,
+          90
+        ],
+        "n_near_tokens": 0
+      }
+    }
+  },
+  {
+    "question_id": 2,
+    "correct_answer": "Lisa Clark",
+    "conditions": {
+      "C2-block-random-seed2": {
+        "raw": "Lisa Clark",
+        "answer": "Lisa Clark",
+        "correct": true,
+        "new_token_ids": [
+          72749,
+          21304,
+          151645
+        ],
+        "hidden_copy1_tokens": [
+          40,
+          41,
+          47,
+          50,
+          60,
+          73,
+          78,
+          82,
+          85
+        ],
+        "n_near_tokens": 1
+      },
+      "C2-block-random-far": {
+        "raw": "Susan Robinson",
+        "answer": "Susan Robinson",
+        "correct": false,
+        "new_token_ids": [
+          85283,
+          27181,
+          151645
+        ],
+        "hidden_copy1_tokens": [
+          38,
+          47,
+          50,
+          56,
+          76,
+          78,
+          79,
+          82,
+          85
+        ],
+        "n_near_tokens": 0
+      }
+    }
+  }
+]

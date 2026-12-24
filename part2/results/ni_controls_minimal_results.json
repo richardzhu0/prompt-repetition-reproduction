@@ -1,0 +1,7502 @@
+[
+  {
+    "question_id": 0,
+    "correct_answer": "David Scott",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:16:36+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "David Scott",
+        "answer": "David Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "David Scott",
+        "answer": "David Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "David Scott",
+        "answer": "David Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "David Scott",
+        "answer": "David Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "David Scott",
+        "answer": "David Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "David Scott",
+        "answer": "David Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "David Scott",
+        "answer": "David Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "David Scott",
+        "answer": "David Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 1,
+    "correct_answer": "Charles White",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:16:54+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Charles White",
+        "answer": "Charles White",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Charles White",
+        "answer": "Charles White",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Charles White",
+        "answer": "Charles White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Charles White",
+        "answer": "Charles White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Charles White",
+        "answer": "Charles White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Charles White",
+        "answer": "Charles White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Charles White",
+        "answer": "Charles White",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Charles White",
+        "answer": "Charles White",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 2,
+    "correct_answer": "Richard Brown",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:17:06+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Richard Brown",
+        "answer": "Richard Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Richard Brown",
+        "answer": "Richard Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Richard Brown",
+        "answer": "Richard Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Richard Brown",
+        "answer": "Richard Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Richard Brown",
+        "answer": "Richard Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Richard Brown",
+        "answer": "Richard Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Richard Brown",
+        "answer": "Richard Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Richard Brown",
+        "answer": "Richard Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 3,
+    "correct_answer": "Joseph Miller",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:17:23+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Joseph Miller",
+        "answer": "Joseph Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Joseph Miller",
+        "answer": "Joseph Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Joseph Miller",
+        "answer": "Joseph Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Joseph Miller",
+        "answer": "Joseph Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Joseph Miller",
+        "answer": "Joseph Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Paul Allen",
+        "answer": "Paul Allen",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Joseph Miller",
+        "answer": "Joseph Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Joseph Miller",
+        "answer": "Joseph Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 4,
+    "correct_answer": "Emily Allen",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:17:34+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Emily Allen",
+        "answer": "Emily Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Emily Allen",
+        "answer": "Emily Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Emily Allen",
+        "answer": "Emily Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Emily Allen",
+        "answer": "Emily Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Emily Allen",
+        "answer": "Emily Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Emily Allen",
+        "answer": "Emily Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Emily Allen",
+        "answer": "Emily Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Emily Allen",
+        "answer": "Emily Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 5,
+    "correct_answer": "Jessica Scott",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:17:47+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Jessica Scott",
+        "answer": "Jessica Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Jessica Scott",
+        "answer": "Jessica Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Jessica Scott",
+        "answer": "Jessica Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Jessica Scott",
+        "answer": "Jessica Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Jessica Scott",
+        "answer": "Jessica Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Jessica Scott",
+        "answer": "Jessica Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Jessica Scott",
+        "answer": "Jessica Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Jessica Scott",
+        "answer": "Jessica Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 6,
+    "correct_answer": "Anthony Johnson",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:18:09+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Anthony Johnson",
+        "answer": "Anthony Johnson",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Anthony Johnson",
+        "answer": "Anthony Johnson",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Anthony Johnson",
+        "answer": "Anthony Johnson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Anthony Johnson",
+        "answer": "Anthony Johnson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Anthony Johnson",
+        "answer": "Anthony Johnson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Sandra Brown",
+        "answer": "Sandra Brown",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Anthony Johnson",
+        "answer": "Anthony Johnson",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Anthony Johnson",
+        "answer": "Anthony Johnson",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 7,
+    "correct_answer": "Kenneth Anderson",
+    "duplicate_target": true,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:18:21+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Ashley Perez",
+        "answer": "Ashley Perez",
+        "correct": false,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Kenneth Anderson",
+        "answer": "Kenneth Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Kenneth Anderson",
+        "answer": "Kenneth Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Kenneth Anderson",
+        "answer": "Kenneth Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Ashley Perez",
+        "answer": "Ashley Perez",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Joseph Gonzalez",
+        "answer": "Joseph Gonzalez",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Joshua Nguyen",
+        "answer": "Joshua Nguyen",
+        "correct": false,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Kenneth Anderson",
+        "answer": "Kenneth Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 8,
+    "correct_answer": "Daniel Thomas",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:18:35+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Daniel Thomas",
+        "answer": "Daniel Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Daniel Thomas",
+        "answer": "Daniel Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Daniel Thomas",
+        "answer": "Daniel Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Daniel Thomas",
+        "answer": "Daniel Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Daniel Thomas",
+        "answer": "Daniel Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Daniel Thomas",
+        "answer": "Daniel Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Daniel Thomas",
+        "answer": "Daniel Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Daniel Thomas",
+        "answer": "Daniel Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 9,
+    "correct_answer": "Margaret White",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:19:09+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Margaret White",
+        "answer": "Margaret White",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Margaret White",
+        "answer": "Margaret White",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Margaret White",
+        "answer": "Margaret White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Margaret White",
+        "answer": "Margaret White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Margaret White",
+        "answer": "Margaret White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Margaret White",
+        "answer": "Margaret White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Margaret White",
+        "answer": "Margaret White",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Margaret White",
+        "answer": "Margaret White",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 10,
+    "correct_answer": "Elizabeth Garcia",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:19:20+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Elizabeth Garcia",
+        "answer": "Elizabeth Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Elizabeth Garcia",
+        "answer": "Elizabeth Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Elizabeth Garcia",
+        "answer": "Elizabeth Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Elizabeth Garcia",
+        "answer": "Elizabeth Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Elizabeth Garcia",
+        "answer": "Elizabeth Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Elizabeth Garcia",
+        "answer": "Elizabeth Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Elizabeth Garcia",
+        "answer": "Elizabeth Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Elizabeth Garcia",
+        "answer": "Elizabeth Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 11,
+    "correct_answer": "David Jackson",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:19:30+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Richard Williams",
+        "answer": "Richard Williams",
+        "correct": false,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "David Jackson",
+        "answer": "David Jackson",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "David Jackson",
+        "answer": "David Jackson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "David Jackson",
+        "answer": "David Jackson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Richard Williams",
+        "answer": "Richard Williams",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "David Jackson",
+        "answer": "David Jackson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Richard Williams",
+        "answer": "Richard Williams",
+        "correct": false,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "David Jackson",
+        "answer": "David Jackson",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 12,
+    "correct_answer": "Mark Jones",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:19:53+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Mark Jones",
+        "answer": "Mark Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Mark Jones",
+        "answer": "Mark Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Mark Jones",
+        "answer": "Mark Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Mark Jones",
+        "answer": "Mark Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Mark Jones",
+        "answer": "Mark Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Sarah Allen",
+        "answer": "Sarah Allen",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Mark Jones",
+        "answer": "Mark Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Mark Jones",
+        "answer": "Mark Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 13,
+    "correct_answer": "Jessica Miller",
+    "duplicate_target": true,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:20:11+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Jessica Miller",
+        "answer": "Jessica Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Jessica Miller",
+        "answer": "Jessica Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Jessica Miller",
+        "answer": "Jessica Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Jessica Miller",
+        "answer": "Jessica Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Jessica Miller",
+        "answer": "Jessica Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Jessica Miller",
+        "answer": "Jessica Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Jessica Miller",
+        "answer": "Jessica Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Jessica Miller",
+        "answer": "Jessica Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 14,
+    "correct_answer": "James Wilson",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:20:24+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Emily Brown",
+        "answer": "Emily Brown",
+        "correct": false,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "James Wilson",
+        "answer": "James Wilson",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "James Wilson",
+        "answer": "James Wilson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "James Wilson",
+        "answer": "James Wilson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Emily Brown",
+        "answer": "Emily Brown",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Emily Brown",
+        "answer": "Emily Brown",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Emily Lewis",
+        "answer": "Emily Lewis",
+        "correct": false,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "James Wilson",
+        "answer": "James Wilson",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 15,
+    "correct_answer": "Robert Brown",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:20:35+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Robert Brown",
+        "answer": "Robert Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Robert Brown",
+        "answer": "Robert Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Robert Brown",
+        "answer": "Robert Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Robert Brown",
+        "answer": "Robert Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Robert Brown",
+        "answer": "Robert Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Robert Brown",
+        "answer": "Robert Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Robert Brown",
+        "answer": "Robert Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Robert Brown",
+        "answer": "Robert Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 16,
+    "correct_answer": "Matthew Flores",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:20:45+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Matthew Flores",
+        "answer": "Matthew Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Matthew Flores",
+        "answer": "Matthew Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Matthew Flores",
+        "answer": "Matthew Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Matthew Flores",
+        "answer": "Matthew Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Matthew Flores",
+        "answer": "Matthew Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Matthew Flores",
+        "answer": "Matthew Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Matthew Flores",
+        "answer": "Matthew Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Matthew Flores",
+        "answer": "Matthew Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 17,
+    "correct_answer": "John Allen",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:20:59+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "John Allen",
+        "answer": "John Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "John Allen",
+        "answer": "John Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "John Allen",
+        "answer": "John Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "John Allen",
+        "answer": "John Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "John Allen",
+        "answer": "John Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "John Allen",
+        "answer": "John Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "John Allen",
+        "answer": "John Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "John Allen",
+        "answer": "John Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 18,
+    "correct_answer": "Daniel Lewis",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:21:11+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Daniel Lewis",
+        "answer": "Daniel Lewis",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Daniel Lewis",
+        "answer": "Daniel Lewis",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Daniel Lewis",
+        "answer": "Daniel Lewis",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Daniel Lewis",
+        "answer": "Daniel Lewis",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Daniel Lewis",
+        "answer": "Daniel Lewis",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Daniel Lewis",
+        "answer": "Daniel Lewis",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Daniel Lewis",
+        "answer": "Daniel Lewis",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Daniel Lewis",
+        "answer": "Daniel Lewis",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 19,
+    "correct_answer": "Dorothy Jones",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:21:23+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Dorothy Jones",
+        "answer": "Dorothy Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 3,
+          "thoughts": null,
+          "total": 196
+        }
+      },
+      "C1": {
+        "raw": "Dorothy Jones",
+        "answer": "Dorothy Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 3,
+          "thoughts": null,
+          "total": 196
+        }
+      },
+      "C2": {
+        "raw": "Dorothy Jones",
+        "answer": "Dorothy Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 3,
+          "thoughts": null,
+          "total": 366
+        }
+      },
+      "C3": {
+        "raw": "Dorothy Jones",
+        "answer": "Dorothy Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 3,
+          "thoughts": null,
+          "total": 366
+        }
+      },
+      "C4": {
+        "raw": "Dorothy Jones",
+        "answer": "Dorothy Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 3,
+          "thoughts": null,
+          "total": 366
+        }
+      },
+      "C5": {
+        "raw": "Susan Clark",
+        "answer": "Susan Clark",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Dorothy Jones",
+        "answer": "Dorothy Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 3,
+          "thoughts": null,
+          "total": 207
+        }
+      },
+      "C7": {
+        "raw": "Dorothy Jones",
+        "answer": "Dorothy Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 3,
+          "thoughts": null,
+          "total": 355
+        }
+      }
+    }
+  },
+  {
+    "question_id": 20,
+    "correct_answer": "Donna Clark",
+    "duplicate_target": false,
+    "query_tokens": 171,
+    "filler_words": 150,
+    "filler_tokens": 171,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:21:36+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Donna Clark",
+        "answer": "Donna Clark",
+        "correct": true,
+        "usage": {
+          "prompt": 194,
+          "output": 2,
+          "thoughts": null,
+          "total": 196
+        }
+      },
+      "C1": {
+        "raw": "Donna Clark",
+        "answer": "Donna Clark",
+        "correct": true,
+        "usage": {
+          "prompt": 194,
+          "output": 2,
+          "thoughts": null,
+          "total": 196
+        }
+      },
+      "C2": {
+        "raw": "Donna Clark",
+        "answer": "Donna Clark",
+        "correct": true,
+        "usage": {
+          "prompt": 365,
+          "output": 2,
+          "thoughts": null,
+          "total": 367
+        }
+      },
+      "C3": {
+        "raw": "Donna Clark",
+        "answer": "Donna Clark",
+        "correct": true,
+        "usage": {
+          "prompt": 365,
+          "output": 2,
+          "thoughts": null,
+          "total": 367
+        }
+      },
+      "C4": {
+        "raw": "Donna Clark",
+        "answer": "Donna Clark",
+        "correct": true,
+        "usage": {
+          "prompt": 365,
+          "output": 2,
+          "thoughts": null,
+          "total": 367
+        }
+      },
+      "C5": {
+        "raw": "Donna Clark",
+        "answer": "Donna Clark",
+        "correct": true,
+        "usage": {
+          "prompt": 365,
+          "output": 2,
+          "thoughts": null,
+          "total": 367
+        }
+      },
+      "C6": {
+        "raw": "Donna Clark",
+        "answer": "Donna Clark",
+        "correct": true,
+        "usage": {
+          "prompt": 205,
+          "output": 2,
+          "thoughts": null,
+          "total": 207
+        }
+      },
+      "C7": {
+        "raw": "Donna Clark",
+        "answer": "Donna Clark",
+        "correct": true,
+        "usage": {
+          "prompt": 354,
+          "output": 2,
+          "thoughts": null,
+          "total": 356
+        }
+      }
+    }
+  },
+  {
+    "question_id": 21,
+    "correct_answer": "Linda Perez",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:21:49+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Linda Perez",
+        "answer": "Linda Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Linda Perez",
+        "answer": "Linda Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Linda Perez",
+        "answer": "Linda Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Linda Perez",
+        "answer": "Linda Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Linda Perez",
+        "answer": "Linda Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Linda Perez",
+        "answer": "Linda Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Linda Perez",
+        "answer": "Linda Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Linda Perez",
+        "answer": "Linda Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 22,
+    "correct_answer": "Margaret Anderson",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:22:01+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Margaret Anderson",
+        "answer": "Margaret Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Margaret Anderson",
+        "answer": "Margaret Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Margaret Anderson",
+        "answer": "Margaret Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Margaret Anderson",
+        "answer": "Margaret Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Margaret Anderson",
+        "answer": "Margaret Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Richard Rodriguez",
+        "answer": "Richard Rodriguez",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Margaret Anderson",
+        "answer": "Margaret Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Margaret Anderson",
+        "answer": "Margaret Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 23,
+    "correct_answer": "Linda Flores",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:22:17+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Linda Flores",
+        "answer": "Linda Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Linda Flores",
+        "answer": "Linda Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Linda Flores",
+        "answer": "Linda Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Linda Flores",
+        "answer": "Linda Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Linda Flores",
+        "answer": "Linda Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Linda Flores",
+        "answer": "Linda Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Linda Flores",
+        "answer": "Linda Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Linda Flores",
+        "answer": "Linda Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 24,
+    "correct_answer": "Steven Robinson",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:22:30+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Steven Robinson",
+        "answer": "Steven Robinson",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Steven Robinson",
+        "answer": "Steven Robinson",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Steven Robinson",
+        "answer": "Steven Robinson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Steven Robinson",
+        "answer": "Steven Robinson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Steven Robinson",
+        "answer": "Steven Robinson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Jennifer Martinez",
+        "answer": "Jennifer Martinez",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Steven Robinson",
+        "answer": "Steven Robinson",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Steven Robinson",
+        "answer": "Steven Robinson",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 25,
+    "correct_answer": "Mark Perez",
+    "duplicate_target": true,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:22:43+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Mark Perez",
+        "answer": "Mark Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Mark Perez",
+        "answer": "Mark Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Mark Perez",
+        "answer": "Mark Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Mark Perez",
+        "answer": "Mark Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Mark Perez",
+        "answer": "Mark Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Kimberly Nguyen",
+        "answer": "Kimberly Nguyen",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 3,
+          "thoughts": null,
+          "total": 366
+        }
+      },
+      "C6": {
+        "raw": "Mark Perez",
+        "answer": "Mark Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Mark Perez",
+        "answer": "Mark Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 26,
+    "correct_answer": "Jessica Lopez",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:22:56+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Jessica Lopez",
+        "answer": "Jessica Lopez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Jessica Lopez",
+        "answer": "Jessica Lopez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Jessica Lopez",
+        "answer": "Jessica Lopez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Jessica Lopez",
+        "answer": "Jessica Lopez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Jessica Lopez",
+        "answer": "Jessica Lopez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Jessica Lopez",
+        "answer": "Jessica Lopez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Jessica Lopez",
+        "answer": "Jessica Lopez",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Jessica Lopez",
+        "answer": "Jessica Lopez",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 27,
+    "correct_answer": "William Garcia",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:23:12+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "William Garcia",
+        "answer": "William Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "William Garcia",
+        "answer": "William Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "William Garcia",
+        "answer": "William Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "William Garcia",
+        "answer": "William Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "William Garcia",
+        "answer": "William Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "William Garcia",
+        "answer": "William Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "William Garcia",
+        "answer": "William Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "William Garcia",
+        "answer": "William Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 28,
+    "correct_answer": "Elizabeth White",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:23:25+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Elizabeth White",
+        "answer": "Elizabeth White",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Elizabeth White",
+        "answer": "Elizabeth White",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Elizabeth White",
+        "answer": "Elizabeth White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Elizabeth White",
+        "answer": "Elizabeth White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Elizabeth White",
+        "answer": "Elizabeth White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Elizabeth White",
+        "answer": "Elizabeth White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Elizabeth White",
+        "answer": "Elizabeth White",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Elizabeth White",
+        "answer": "Elizabeth White",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 29,
+    "correct_answer": "Ashley Hernandez",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:23:44+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Ashley Hernandez",
+        "answer": "Ashley Hernandez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Ashley Hernandez",
+        "answer": "Ashley Hernandez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Ashley Hernandez",
+        "answer": "Ashley Hernandez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Ashley Hernandez",
+        "answer": "Ashley Hernandez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Ashley Hernandez",
+        "answer": "Ashley Hernandez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Ashley Hernandez",
+        "answer": "Ashley Hernandez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Ashley Hernandez",
+        "answer": "Ashley Hernandez",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Ashley Hernandez",
+        "answer": "Ashley Hernandez",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 30,
+    "correct_answer": "John Anderson",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:23:56+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "John Anderson",
+        "answer": "John Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "John Anderson",
+        "answer": "John Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "John Anderson",
+        "answer": "John Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "John Anderson",
+        "answer": "John Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "John Anderson",
+        "answer": "John Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "John Anderson",
+        "answer": "John Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "John Anderson",
+        "answer": "John Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "John Anderson",
+        "answer": "John Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 31,
+    "correct_answer": "Nancy Moore",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:24:18+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Nancy Moore",
+        "answer": "Nancy Moore",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Nancy Moore",
+        "answer": "Nancy Moore",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Nancy Moore",
+        "answer": "Nancy Moore",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Nancy Moore",
+        "answer": "Nancy Moore",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Nancy Moore",
+        "answer": "Nancy Moore",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Nancy Moore",
+        "answer": "Nancy Moore",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Nancy Moore",
+        "answer": "Nancy Moore",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Nancy Moore",
+        "answer": "Nancy Moore",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 32,
+    "correct_answer": "Emily Jackson",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:24:32+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Emily Hill",
+        "answer": "Emily Hill",
+        "correct": false,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Emily Jackson",
+        "answer": "Emily Jackson",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Emily Jackson",
+        "answer": "Emily Jackson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Emily Jackson",
+        "answer": "Emily Jackson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Emily Hill",
+        "answer": "Emily Hill",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Emily Hill",
+        "answer": "Emily Hill",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Emily Hill",
+        "answer": "Emily Hill",
+        "correct": false,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Emily Jackson",
+        "answer": "Emily Jackson",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 33,
+    "correct_answer": "Paul Torres",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:24:54+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Paul Torres",
+        "answer": "Paul Torres",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Paul Torres",
+        "answer": "Paul Torres",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Paul Torres",
+        "answer": "Paul Torres",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Paul Torres",
+        "answer": "Paul Torres",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Paul Torres",
+        "answer": "Paul Torres",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Paul Torres",
+        "answer": "Paul Torres",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Paul Torres",
+        "answer": "Paul Torres",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Paul Torres",
+        "answer": "Paul Torres",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 34,
+    "correct_answer": "David Nguyen",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:25:07+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "David Nguyen",
+        "answer": "David Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "David Nguyen",
+        "answer": "David Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "David Nguyen",
+        "answer": "David Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "David Nguyen",
+        "answer": "David Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "David Nguyen",
+        "answer": "David Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "David Nguyen",
+        "answer": "David Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "David Nguyen",
+        "answer": "David Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "David Nguyen",
+        "answer": "David Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 35,
+    "correct_answer": "Barbara Ramirez",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:25:21+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Karen Brown",
+        "answer": "Karen Brown",
+        "correct": false,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Barbara Ramirez",
+        "answer": "Barbara Ramirez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Barbara Ramirez",
+        "answer": "Barbara Ramirez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Barbara Ramirez",
+        "answer": "Barbara Ramirez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Karen Brown",
+        "answer": "Karen Brown",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Karen Brown",
+        "answer": "Karen Brown",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Karen Brown",
+        "answer": "Karen Brown",
+        "correct": false,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Barbara Ramirez",
+        "answer": "Barbara Ramirez",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 36,
+    "correct_answer": "Matthew Lee",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:25:30+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Matthew Lee",
+        "answer": "Matthew Lee",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Matthew Lee",
+        "answer": "Matthew Lee",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Matthew Lee",
+        "answer": "Matthew Lee",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Matthew Lee",
+        "answer": "Matthew Lee",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Matthew Lee",
+        "answer": "Matthew Lee",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Matthew Lee",
+        "answer": "Matthew Lee",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Matthew Lee",
+        "answer": "Matthew Lee",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Matthew Lee",
+        "answer": "Matthew Lee",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 37,
+    "correct_answer": "Emily Flores",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:25:39+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Emily Flores",
+        "answer": "Emily Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Emily Flores",
+        "answer": "Emily Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Emily Flores",
+        "answer": "Emily Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Emily Flores",
+        "answer": "Emily Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Emily Flores",
+        "answer": "Emily Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Emily Flores",
+        "answer": "Emily Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Emily Flores",
+        "answer": "Emily Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Emily Flores",
+        "answer": "Emily Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 38,
+    "correct_answer": "Mark Gonzalez",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:25:48+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Mark Gonzalez",
+        "answer": "Mark Gonzalez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Mark Gonzalez",
+        "answer": "Mark Gonzalez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Mark Gonzalez",
+        "answer": "Mark Gonzalez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Mark Gonzalez",
+        "answer": "Mark Gonzalez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Mark Gonzalez",
+        "answer": "Mark Gonzalez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Mark Gonzalez",
+        "answer": "Mark Gonzalez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Mark Gonzalez",
+        "answer": "Mark Gonzalez",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Mark Gonzalez",
+        "answer": "Mark Gonzalez",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 39,
+    "correct_answer": "Anthony Brown",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:25:57+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Anthony Brown",
+        "answer": "Anthony Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Anthony Brown",
+        "answer": "Anthony Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Anthony Brown",
+        "answer": "Anthony Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Anthony Brown",
+        "answer": "Anthony Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Anthony Brown",
+        "answer": "Anthony Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Anthony Brown",
+        "answer": "Anthony Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Anthony Brown",
+        "answer": "Anthony Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Anthony Brown",
+        "answer": "Anthony Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 40,
+    "correct_answer": "Robert Nguyen",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:26:06+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Robert Nguyen",
+        "answer": "Robert Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Robert Nguyen",
+        "answer": "Robert Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Robert Nguyen",
+        "answer": "Robert Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Robert Nguyen",
+        "answer": "Robert Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Robert Nguyen",
+        "answer": "Robert Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Robert Nguyen",
+        "answer": "Robert Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Robert Nguyen",
+        "answer": "Robert Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Robert Nguyen",
+        "answer": "Robert Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 41,
+    "correct_answer": "Barbara Allen",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:26:13+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Barbara Allen",
+        "answer": "Barbara Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Barbara Allen",
+        "answer": "Barbara Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Barbara Allen",
+        "answer": "Barbara Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Barbara Allen",
+        "answer": "Barbara Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Barbara Allen",
+        "answer": "Barbara Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Barbara Allen",
+        "answer": "Barbara Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Barbara Allen",
+        "answer": "Barbara Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Barbara Allen",
+        "answer": "Barbara Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 42,
+    "correct_answer": "Paul Anderson",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:26:22+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Paul Anderson",
+        "answer": "Paul Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Paul Anderson",
+        "answer": "Paul Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Paul Anderson",
+        "answer": "Paul Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Paul Anderson",
+        "answer": "Paul Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Paul Anderson",
+        "answer": "Paul Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Kenneth Hernandez",
+        "answer": "Kenneth Hernandez",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Paul Anderson",
+        "answer": "Paul Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Paul Anderson",
+        "answer": "Paul Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 43,
+    "correct_answer": "Elizabeth Thomas",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:26:31+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Elizabeth Thomas",
+        "answer": "Elizabeth Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Elizabeth Thomas",
+        "answer": "Elizabeth Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Elizabeth Thomas",
+        "answer": "Elizabeth Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Elizabeth Thomas",
+        "answer": "Elizabeth Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Elizabeth Thomas",
+        "answer": "Elizabeth Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Elizabeth Thomas",
+        "answer": "Elizabeth Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Elizabeth Thomas",
+        "answer": "Elizabeth Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Elizabeth Thomas",
+        "answer": "Elizabeth Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 44,
+    "correct_answer": "Steven Moore",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:26:39+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Steven Moore",
+        "answer": "Steven Moore",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Steven Moore",
+        "answer": "Steven Moore",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Steven Moore",
+        "answer": "Steven Moore",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Steven Moore",
+        "answer": "Steven Moore",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Steven Moore",
+        "answer": "Steven Moore",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Elizabeth Perez",
+        "answer": "Elizabeth Perez",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Steven Moore",
+        "answer": "Steven Moore",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Steven Moore",
+        "answer": "Steven Moore",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 45,
+    "correct_answer": "Daniel Nguyen",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:26:46+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Daniel Nguyen",
+        "answer": "Daniel Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Daniel Nguyen",
+        "answer": "Daniel Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Daniel Nguyen",
+        "answer": "Daniel Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Daniel Nguyen",
+        "answer": "Daniel Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Daniel Nguyen",
+        "answer": "Daniel Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Daniel Nguyen",
+        "answer": "Daniel Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Daniel Nguyen",
+        "answer": "Daniel Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Daniel Nguyen",
+        "answer": "Daniel Nguyen",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 46,
+    "correct_answer": "Donald Taylor",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:26:54+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Donald Taylor",
+        "answer": "Donald Taylor",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Donald Taylor",
+        "answer": "Donald Taylor",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Donald Taylor",
+        "answer": "Donald Taylor",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Donald Taylor",
+        "answer": "Donald Taylor",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Donald Taylor",
+        "answer": "Donald Taylor",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Donald Taylor",
+        "answer": "Donald Taylor",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Donald Taylor",
+        "answer": "Donald Taylor",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Donald Taylor",
+        "answer": "Donald Taylor",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 47,
+    "correct_answer": "Dorothy White",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:27:01+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Dorothy White",
+        "answer": "Dorothy White",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 3,
+          "thoughts": null,
+          "total": 196
+        }
+      },
+      "C1": {
+        "raw": "Dorothy White",
+        "answer": "Dorothy White",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 3,
+          "thoughts": null,
+          "total": 196
+        }
+      },
+      "C2": {
+        "raw": "Dorothy White",
+        "answer": "Dorothy White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 3,
+          "thoughts": null,
+          "total": 366
+        }
+      },
+      "C3": {
+        "raw": "Dorothy White",
+        "answer": "Dorothy White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 3,
+          "thoughts": null,
+          "total": 366
+        }
+      },
+      "C4": {
+        "raw": "Dorothy White",
+        "answer": "Dorothy White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 3,
+          "thoughts": null,
+          "total": 366
+        }
+      },
+      "C5": {
+        "raw": "Dorothy White",
+        "answer": "Dorothy White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 3,
+          "thoughts": null,
+          "total": 366
+        }
+      },
+      "C6": {
+        "raw": "Dorothy White",
+        "answer": "Dorothy White",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 3,
+          "thoughts": null,
+          "total": 207
+        }
+      },
+      "C7": {
+        "raw": "Dorothy White",
+        "answer": "Dorothy White",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 3,
+          "thoughts": null,
+          "total": 355
+        }
+      }
+    }
+  },
+  {
+    "question_id": 48,
+    "correct_answer": "Barbara Harris",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:27:09+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Linda Nguyen",
+        "answer": "Linda Nguyen",
+        "correct": false,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Barbara Harris",
+        "answer": "Barbara Harris",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Barbara Harris",
+        "answer": "Barbara Harris",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Barbara Harris",
+        "answer": "Barbara Harris",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Linda Nguyen",
+        "answer": "Linda Nguyen",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Richard King",
+        "answer": "Richard King",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Dorothy Lopez",
+        "answer": "Dorothy Lopez",
+        "correct": false,
+        "usage": {
+          "prompt": 204,
+          "output": 3,
+          "thoughts": null,
+          "total": 207
+        }
+      },
+      "C7": {
+        "raw": "Barbara Harris",
+        "answer": "Barbara Harris",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 49,
+    "correct_answer": "Matthew Walker",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:27:16+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Matthew Walker",
+        "answer": "Matthew Walker",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Matthew Walker",
+        "answer": "Matthew Walker",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Matthew Walker",
+        "answer": "Matthew Walker",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Matthew Walker",
+        "answer": "Matthew Walker",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Matthew Walker",
+        "answer": "Matthew Walker",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Matthew Walker",
+        "answer": "Matthew Walker",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Matthew Walker",
+        "answer": "Matthew Walker",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Matthew Walker",
+        "answer": "Matthew Walker",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 50,
+    "correct_answer": "Jessica Garcia",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:27:26+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Jessica Garcia",
+        "answer": "Jessica Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Jessica Garcia",
+        "answer": "Jessica Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Jessica Garcia",
+        "answer": "Jessica Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Jessica Garcia",
+        "answer": "Jessica Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Jessica Garcia",
+        "answer": "Jessica Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Elizabeth Thompson",
+        "answer": "Elizabeth Thompson",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Jessica Garcia",
+        "answer": "Jessica Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Jessica Garcia",
+        "answer": "Jessica Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 51,
+    "correct_answer": "James Taylor",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:27:35+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "James Taylor",
+        "answer": "James Taylor",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "James Taylor",
+        "answer": "James Taylor",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "James Taylor",
+        "answer": "James Taylor",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "James Taylor",
+        "answer": "James Taylor",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "James Taylor",
+        "answer": "James Taylor",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "James Taylor",
+        "answer": "James Taylor",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "James Taylor",
+        "answer": "James Taylor",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "James Taylor",
+        "answer": "James Taylor",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 52,
+    "correct_answer": "Dorothy Anderson",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:27:43+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Dorothy Anderson",
+        "answer": "Dorothy Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 3,
+          "thoughts": null,
+          "total": 196
+        }
+      },
+      "C1": {
+        "raw": "Dorothy Anderson",
+        "answer": "Dorothy Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 3,
+          "thoughts": null,
+          "total": 196
+        }
+      },
+      "C2": {
+        "raw": "Dorothy Anderson",
+        "answer": "Dorothy Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 3,
+          "thoughts": null,
+          "total": 366
+        }
+      },
+      "C3": {
+        "raw": "Dorothy Anderson",
+        "answer": "Dorothy Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 3,
+          "thoughts": null,
+          "total": 366
+        }
+      },
+      "C4": {
+        "raw": "Dorothy Anderson",
+        "answer": "Dorothy Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 3,
+          "thoughts": null,
+          "total": 366
+        }
+      },
+      "C5": {
+        "raw": "Dorothy Anderson",
+        "answer": "Dorothy Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 3,
+          "thoughts": null,
+          "total": 366
+        }
+      },
+      "C6": {
+        "raw": "Dorothy Anderson",
+        "answer": "Dorothy Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 3,
+          "thoughts": null,
+          "total": 207
+        }
+      },
+      "C7": {
+        "raw": "Dorothy Anderson",
+        "answer": "Dorothy Anderson",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 3,
+          "thoughts": null,
+          "total": 355
+        }
+      }
+    }
+  },
+  {
+    "question_id": 53,
+    "correct_answer": "Richard Jones",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:27:50+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Richard Jones",
+        "answer": "Richard Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Richard Jones",
+        "answer": "Richard Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Richard Jones",
+        "answer": "Richard Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Richard Jones",
+        "answer": "Richard Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Richard Jones",
+        "answer": "Richard Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Thomas Rodriguez",
+        "answer": "Thomas Rodriguez",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Richard Jones",
+        "answer": "Richard Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Richard Jones",
+        "answer": "Richard Jones",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 54,
+    "correct_answer": "Matthew Rodriguez",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:27:57+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Matthew Rodriguez",
+        "answer": "Matthew Rodriguez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Matthew Rodriguez",
+        "answer": "Matthew Rodriguez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Matthew Rodriguez",
+        "answer": "Matthew Rodriguez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Matthew Rodriguez",
+        "answer": "Matthew Rodriguez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Matthew Rodriguez",
+        "answer": "Matthew Rodriguez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Matthew Rodriguez",
+        "answer": "Matthew Rodriguez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Matthew Rodriguez",
+        "answer": "Matthew Rodriguez",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Matthew Rodriguez",
+        "answer": "Matthew Rodriguez",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 55,
+    "correct_answer": "David Flores",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:28:05+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "David Flores",
+        "answer": "David Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "David Flores",
+        "answer": "David Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "David Flores",
+        "answer": "David Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "David Flores",
+        "answer": "David Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "David Flores",
+        "answer": "David Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "David Flores",
+        "answer": "David Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "David Flores",
+        "answer": "David Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "David Flores",
+        "answer": "David Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 56,
+    "correct_answer": "Nancy Garcia",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:28:13+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Nancy Garcia",
+        "answer": "Nancy Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Nancy Garcia",
+        "answer": "Nancy Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Nancy Garcia",
+        "answer": "Nancy Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Nancy Garcia",
+        "answer": "Nancy Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Nancy Garcia",
+        "answer": "Nancy Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Nancy Garcia",
+        "answer": "Nancy Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Nancy Garcia",
+        "answer": "Nancy Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Nancy Garcia",
+        "answer": "Nancy Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 57,
+    "correct_answer": "Paul Martin",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:28:21+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Paul Martin",
+        "answer": "Paul Martin",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Paul Martin",
+        "answer": "Paul Martin",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Paul Martin",
+        "answer": "Paul Martin",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Paul Martin",
+        "answer": "Paul Martin",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Paul Martin",
+        "answer": "Paul Martin",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Paul Martin",
+        "answer": "Paul Martin",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Paul Martin",
+        "answer": "Paul Martin",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Paul Martin",
+        "answer": "Paul Martin",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 58,
+    "correct_answer": "Donna Lewis",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:28:30+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Anthony Lee",
+        "answer": "Anthony Lee",
+        "correct": false,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Donna Lewis",
+        "answer": "Donna Lewis",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Donna Lewis",
+        "answer": "Donna Lewis",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Donna Lewis",
+        "answer": "Donna Lewis",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Anthony Lee",
+        "answer": "Anthony Lee",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Anthony Lee",
+        "answer": "Anthony Lee",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Anthony Lee",
+        "answer": "Anthony Lee",
+        "correct": false,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Donna Lewis",
+        "answer": "Donna Lewis",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 59,
+    "correct_answer": "Thomas Garcia",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:28:37+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Thomas Garcia",
+        "answer": "Thomas Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Thomas Garcia",
+        "answer": "Thomas Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Thomas Garcia",
+        "answer": "Thomas Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Thomas Garcia",
+        "answer": "Thomas Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Thomas Garcia",
+        "answer": "Thomas Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Thomas Garcia",
+        "answer": "Thomas Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Thomas Garcia",
+        "answer": "Thomas Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Thomas Garcia",
+        "answer": "Thomas Garcia",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 60,
+    "correct_answer": "Elizabeth Flores",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:28:45+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Elizabeth Flores",
+        "answer": "Elizabeth Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Elizabeth Flores",
+        "answer": "Elizabeth Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Elizabeth Flores",
+        "answer": "Elizabeth Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Elizabeth Flores",
+        "answer": "Elizabeth Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Elizabeth Flores",
+        "answer": "Elizabeth Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Elizabeth Flores",
+        "answer": "Elizabeth Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Elizabeth Flores",
+        "answer": "Elizabeth Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Elizabeth Flores",
+        "answer": "Elizabeth Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 61,
+    "correct_answer": "Nancy Thomas",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:28:54+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Nancy Thomas",
+        "answer": "Nancy Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Nancy Thomas",
+        "answer": "Nancy Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Nancy Thomas",
+        "answer": "Nancy Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Nancy Thomas",
+        "answer": "Nancy Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Nancy Thomas",
+        "answer": "Nancy Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Nancy Thomas",
+        "answer": "Nancy Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Nancy Thomas",
+        "answer": "Nancy Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Nancy Thomas",
+        "answer": "Nancy Thomas",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 62,
+    "correct_answer": "Mark Flores",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:29:01+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Mark Flores",
+        "answer": "Mark Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Mark Flores",
+        "answer": "Mark Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Mark Flores",
+        "answer": "Mark Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Mark Flores",
+        "answer": "Mark Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Mark Flores",
+        "answer": "Mark Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Susan Clark",
+        "answer": "Susan Clark",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Mark Flores",
+        "answer": "Mark Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Mark Flores",
+        "answer": "Mark Flores",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 63,
+    "correct_answer": "Charles Miller",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:29:10+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Charles Miller",
+        "answer": "Charles Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Charles Miller",
+        "answer": "Charles Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Charles Miller",
+        "answer": "Charles Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Charles Miller",
+        "answer": "Charles Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Charles Miller",
+        "answer": "Charles Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Margaret Rodriguez",
+        "answer": "Margaret Rodriguez",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Charles Miller",
+        "answer": "Charles Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Charles Miller",
+        "answer": "Charles Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 64,
+    "correct_answer": "Matthew Perez",
+    "duplicate_target": false,
+    "query_tokens": 171,
+    "filler_words": 150,
+    "filler_tokens": 171,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:29:19+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Matthew Perez",
+        "answer": "Matthew Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 194,
+          "output": 2,
+          "thoughts": null,
+          "total": 196
+        }
+      },
+      "C1": {
+        "raw": "Matthew Perez",
+        "answer": "Matthew Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 194,
+          "output": 2,
+          "thoughts": null,
+          "total": 196
+        }
+      },
+      "C2": {
+        "raw": "Matthew Perez",
+        "answer": "Matthew Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 365,
+          "output": 2,
+          "thoughts": null,
+          "total": 367
+        }
+      },
+      "C3": {
+        "raw": "Matthew Perez",
+        "answer": "Matthew Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 365,
+          "output": 2,
+          "thoughts": null,
+          "total": 367
+        }
+      },
+      "C4": {
+        "raw": "Matthew Perez",
+        "answer": "Matthew Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 365,
+          "output": 2,
+          "thoughts": null,
+          "total": 367
+        }
+      },
+      "C5": {
+        "raw": "Matthew Perez",
+        "answer": "Matthew Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 365,
+          "output": 2,
+          "thoughts": null,
+          "total": 367
+        }
+      },
+      "C6": {
+        "raw": "Matthew Perez",
+        "answer": "Matthew Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 205,
+          "output": 2,
+          "thoughts": null,
+          "total": 207
+        }
+      },
+      "C7": {
+        "raw": "Matthew Perez",
+        "answer": "Matthew Perez",
+        "correct": true,
+        "usage": {
+          "prompt": 354,
+          "output": 2,
+          "thoughts": null,
+          "total": 356
+        }
+      }
+    }
+  },
+  {
+    "question_id": 65,
+    "correct_answer": "Kenneth Brown",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:29:27+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Kenneth Brown",
+        "answer": "Kenneth Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Kenneth Brown",
+        "answer": "Kenneth Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Kenneth Brown",
+        "answer": "Kenneth Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Kenneth Brown",
+        "answer": "Kenneth Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Kenneth Brown",
+        "answer": "Kenneth Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Kenneth Brown",
+        "answer": "Kenneth Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Kenneth Brown",
+        "answer": "Kenneth Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Kenneth Brown",
+        "answer": "Kenneth Brown",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 66,
+    "correct_answer": "Karen Allen",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:29:36+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Karen Allen",
+        "answer": "Karen Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Karen Allen",
+        "answer": "Karen Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Karen Allen",
+        "answer": "Karen Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Karen Allen",
+        "answer": "Karen Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Karen Allen",
+        "answer": "Karen Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Karen Allen",
+        "answer": "Karen Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Karen Allen",
+        "answer": "Karen Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Karen Allen",
+        "answer": "Karen Allen",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 67,
+    "correct_answer": "Andrew Miller",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:29:43+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Andrew Miller",
+        "answer": "Andrew Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Andrew Miller",
+        "answer": "Andrew Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Andrew Miller",
+        "answer": "Andrew Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Andrew Miller",
+        "answer": "Andrew Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Andrew Miller",
+        "answer": "Andrew Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Andrew Miller",
+        "answer": "Andrew Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Andrew Miller",
+        "answer": "Andrew Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Andrew Miller",
+        "answer": "Andrew Miller",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 68,
+    "correct_answer": "Dorothy Smith",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:29:50+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Dorothy Smith",
+        "answer": "Dorothy Smith",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 3,
+          "thoughts": null,
+          "total": 196
+        }
+      },
+      "C1": {
+        "raw": "Dorothy Smith",
+        "answer": "Dorothy Smith",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 3,
+          "thoughts": null,
+          "total": 196
+        }
+      },
+      "C2": {
+        "raw": "Dorothy Smith",
+        "answer": "Dorothy Smith",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 3,
+          "thoughts": null,
+          "total": 366
+        }
+      },
+      "C3": {
+        "raw": "Dorothy Smith",
+        "answer": "Dorothy Smith",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 3,
+          "thoughts": null,
+          "total": 366
+        }
+      },
+      "C4": {
+        "raw": "Dorothy Smith",
+        "answer": "Dorothy Smith",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 3,
+          "thoughts": null,
+          "total": 366
+        }
+      },
+      "C5": {
+        "raw": "Dorothy Smith",
+        "answer": "Dorothy Smith",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 3,
+          "thoughts": null,
+          "total": 366
+        }
+      },
+      "C6": {
+        "raw": "Dorothy Smith",
+        "answer": "Dorothy Smith",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 3,
+          "thoughts": null,
+          "total": 207
+        }
+      },
+      "C7": {
+        "raw": "Dorothy Smith",
+        "answer": "Dorothy Smith",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 3,
+          "thoughts": null,
+          "total": 355
+        }
+      }
+    }
+  },
+  {
+    "question_id": 69,
+    "correct_answer": "Patricia Sanchez",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:29:57+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Patricia Sanchez",
+        "answer": "Patricia Sanchez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Patricia Sanchez",
+        "answer": "Patricia Sanchez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Patricia Sanchez",
+        "answer": "Patricia Sanchez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Patricia Sanchez",
+        "answer": "Patricia Sanchez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Patricia Sanchez",
+        "answer": "Patricia Sanchez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Patricia Sanchez",
+        "answer": "Patricia Sanchez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Patricia Sanchez",
+        "answer": "Patricia Sanchez",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Patricia Sanchez",
+        "answer": "Patricia Sanchez",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 70,
+    "correct_answer": "John Young",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:30:06+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Donna Robinson",
+        "answer": "Donna Robinson",
+        "correct": false,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "John Young",
+        "answer": "John Young",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "John Young",
+        "answer": "John Young",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "John Young",
+        "answer": "John Young",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Donna Robinson",
+        "answer": "Donna Robinson",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Susan Gonzalez",
+        "answer": "Susan Gonzalez",
+        "correct": false,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "John Young",
+        "answer": "John Young",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "John Young",
+        "answer": "John Young",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 71,
+    "correct_answer": "Ashley Smith",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:30:15+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Ashley Smith",
+        "answer": "Ashley Smith",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Ashley Smith",
+        "answer": "Ashley Smith",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Ashley Smith",
+        "answer": "Ashley Smith",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Ashley Smith",
+        "answer": "Ashley Smith",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Ashley Smith",
+        "answer": "Ashley Smith",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Ashley Smith",
+        "answer": "Ashley Smith",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Ashley Smith",
+        "answer": "Ashley Smith",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Ashley Smith",
+        "answer": "Ashley Smith",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 72,
+    "correct_answer": "Joseph Martinez",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:30:24+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Joseph Martinez",
+        "answer": "Joseph Martinez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Joseph Martinez",
+        "answer": "Joseph Martinez",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Joseph Martinez",
+        "answer": "Joseph Martinez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Joseph Martinez",
+        "answer": "Joseph Martinez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Joseph Martinez",
+        "answer": "Joseph Martinez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Joseph Martinez",
+        "answer": "Joseph Martinez",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Joseph Martinez",
+        "answer": "Joseph Martinez",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Joseph Martinez",
+        "answer": "Joseph Martinez",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 73,
+    "correct_answer": "Lisa Williams",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:30:31+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Lisa Williams",
+        "answer": "Lisa Williams",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Lisa Williams",
+        "answer": "Lisa Williams",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Lisa Williams",
+        "answer": "Lisa Williams",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Lisa Williams",
+        "answer": "Lisa Williams",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Lisa Williams",
+        "answer": "Lisa Williams",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Lisa Williams",
+        "answer": "Lisa Williams",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Lisa Williams",
+        "answer": "Lisa Williams",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Lisa Williams",
+        "answer": "Lisa Williams",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  },
+  {
+    "question_id": 74,
+    "correct_answer": "Joshua Walker",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "thinking": "minimal",
+    "timestamp_utc": "2026-12-11T08:30:39+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Joshua Walker",
+        "answer": "Joshua Walker",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C1": {
+        "raw": "Joshua Walker",
+        "answer": "Joshua Walker",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": null,
+          "total": 195
+        }
+      },
+      "C2": {
+        "raw": "Joshua Walker",
+        "answer": "Joshua Walker",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C3": {
+        "raw": "Joshua Walker",
+        "answer": "Joshua Walker",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C4": {
+        "raw": "Joshua Walker",
+        "answer": "Joshua Walker",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C5": {
+        "raw": "Joshua Walker",
+        "answer": "Joshua Walker",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": null,
+          "total": 365
+        }
+      },
+      "C6": {
+        "raw": "Joshua Walker",
+        "answer": "Joshua Walker",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": null,
+          "total": 206
+        }
+      },
+      "C7": {
+        "raw": "Joshua Walker",
+        "answer": "Joshua Walker",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": null,
+          "total": 354
+        }
+      }
+    }
+  }
+]

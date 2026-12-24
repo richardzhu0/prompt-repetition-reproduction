@@ -1,0 +1,200 @@
+[
+  {
+    "question_id": 0,
+    "correct_answer": "David Scott",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "timestamp_utc": "2026-12-11T06:57:43+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Charles Wilson\n    18. Patricia",
+        "answer": "Charles Wilson",
+        "correct": false,
+        "usage": {
+          "prompt": 193,
+          "output": 8,
+          "thoughts": 188,
+          "total": 389
+        }
+      },
+      "C1": {
+        "raw": "David Scott",
+        "answer": "David Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": 189,
+          "total": 384
+        }
+      },
+      "C2": {
+        "raw": "David Scott",
+        "answer": "David Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": 190,
+          "total": 555
+        }
+      },
+      "C3": {
+        "raw": "David Scott",
+        "answer": "David Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": 191,
+          "total": 556
+        }
+      },
+      "C4": {
+        "raw": "David Scott",
+        "answer": "David Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": 192,
+          "total": 557
+        }
+      },
+      "C5": {
+        "raw": "David Scott",
+        "answer": "David Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": 188,
+          "total": 553
+        }
+      },
+      "C6": {
+        "raw": "David Scott",
+        "answer": "David Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": 188,
+          "total": 394
+        }
+      },
+      "C7": {
+        "raw": "David Scott",
+        "answer": "David Scott",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": 191,
+          "total": 545
+        }
+      }
+    }
+  },
+  {
+    "question_id": 1,
+    "correct_answer": "Charles White",
+    "duplicate_target": false,
+    "query_tokens": 170,
+    "filler_words": 149,
+    "filler_tokens": 170,
+    "timestamp_utc": "2026-12-11T06:58:02+00:00",
+    "conditions": {
+      "C0": {
+        "raw": "Charles White",
+        "answer": "Charles White",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": 189,
+          "total": 384
+        }
+      },
+      "C1": {
+        "raw": "Charles White",
+        "answer": "Charles White",
+        "correct": true,
+        "usage": {
+          "prompt": 193,
+          "output": 2,
+          "thoughts": 188,
+          "total": 383
+        }
+      },
+      "C2": {
+        "raw": "Charles White",
+        "answer": "Charles White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": 190,
+          "total": 555
+        }
+      },
+      "C3": {
+        "raw": "Charles White",
+        "answer": "Charles White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": 190,
+          "total": 555
+        }
+      },
+      "C4": {
+        "raw": "Charles White",
+        "answer": "Charles White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": 192,
+          "total": 557
+        }
+      },
+      "C5": {
+        "raw": "Charles White",
+        "answer": "Charles White",
+        "correct": true,
+        "usage": {
+          "prompt": 363,
+          "output": 2,
+          "thoughts": 191,
+          "total": 556
+        }
+      },
+      "C6": {
+        "raw": "Charles White",
+        "answer": "Charles White",
+        "correct": true,
+        "usage": {
+          "prompt": 204,
+          "output": 2,
+          "thoughts": 190,
+          "total": 396
+        }
+      },
+      "C7": {
+        "raw": "Charles White",
+        "answer": "Charles White",
+        "correct": true,
+        "usage": {
+          "prompt": 352,
+          "output": 2,
+          "thoughts": 192,
+          "total": 546
+        }
+      }
+    }
+  }
+]

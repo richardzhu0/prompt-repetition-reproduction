@@ -1,0 +1,137 @@
+{
+  "started_utc": "2026-12-14T09:09:46+00:00",
+  "model": "Qwen2.5-3B-Instruct",
+  "task": {
+    "keep": 20,
+    "position": 10,
+    "question": "What's the 10th name?",
+    "tag": "_n20"
+  },
+  "n_questions": 300,
+  "straddling_tokens": {},
+  "determinism": [
+    {
+      "question_id": 0,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 1,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 2,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 3,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 4,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 5,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 6,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 7,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 8,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 9,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 10,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 11,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 12,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 13,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 14,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 15,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 16,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 17,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 18,
+      "identical": true,
+      "matches_phase2": true
+    },
+    {
+      "question_id": 19,
+      "identical": true,
+      "matches_phase2": true
+    }
+  ],
+  "c2_unblocked": {
+    "n": 300,
+    "mismatched_question_ids": [],
+    "all_identical": true,
+    "blocked_pairs_total": 0
+  },
+  "c0_with_block_code": {
+    "n": 300,
+    "mismatched_question_ids": [],
+    "all_identical": true,
+    "blocked_pairs_total": 0
+  },
+  "block_effect": {
+    "max_weight_on_blocked_pairs": {
+      "all": 0.0,
+      "q1": 0.0,
+      "n1": 0.0,
+      "random": 0.0
+    },
+    "max_row_sum_error": 5.364418029785156e-07,
+    "all_zero": true
+  },
+  "passed": true
+}

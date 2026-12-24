@@ -1,0 +1,272 @@
+{
+  "contiguous_verdict": "any solid block of copy 1 hurts",
+  "which_part_verdict": "both parts matter or neither alone does (mixed)",
+  "heads_verdict": "the four heads are not needed for the gain",
+  "name_attention": {
+    "all layers": {
+      "target": 0.03220275416970253,
+      "neighbours": 0.02779979258775711,
+      "wilcoxon_p": 0.25,
+      "diff_correct": 0.0030513647943735123,
+      "diff_wrong": 0.007106155157089233,
+      "mannwhitney_p": 0.6666666865348816
+    },
+    "layers 24-35": {
+      "target": 0.04166186973452568,
+      "neighbours": 0.02816859446465969,
+      "wilcoxon_p": 0.25,
+      "diff_correct": 0.012397989630699158,
+      "diff_wrong": 0.01568385399878025,
+      "mannwhitney_p": 1.0
+    }
+  },
+  "name_profile_all_layers": [
+    0.05520261079072952,
+    0.04092288762331009,
+    0.03459465876221657,
+    0.03519639000296593,
+    0.031323354691267014,
+    0.030405858531594276,
+    0.026275279000401497,
+    0.027059821411967278,
+    0.029595449566841125,
+    0.03220276162028313,
+    0.026004120707511902,
+    0.02212565951049328,
+    0.02333623357117176,
+    0.023081980645656586,
+    0.021297717466950417,
+    0.020036838948726654,
+    0.021660776808857918,
+    0.021180877462029457,
+    0.023590171709656715,
+    0.05028306692838669
+  ],
+  "n_questions": 3,
+  "accuracy": {
+    "C0": {
+      "correct": 0,
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.5615060804490177
+      ]
+    },
+    "C2": {
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "ci95": [
+        0.2076549551264879,
+        0.9385096847238394
+      ]
+    },
+    "C2-block-q1": {
+      "correct": 0,
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.5615060804490177
+      ],
+      "share_of_gain_removed": 1.0,
+      "share_ci95": [
+        1.0,
+        1.0
+      ]
+    },
+    "C2-block-contiguous": {
+      "correct": 1,
+      "accuracy": 0.3333333333333333,
+      "ci95": [
+        0.0614903152761605,
+        0.7923450448735121
+      ],
+      "share_of_gain_removed": 0.5,
+      "share_ci95": [
+        0.0,
+        1.0
+      ]
+    },
+    "C2-block-q1-from-n2": {
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "ci95": [
+        0.2076549551264879,
+        0.9385096847238394
+      ],
+      "share_of_gain_removed": 0.0,
+      "share_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "C2-block-q1-from-q2": {
+      "correct": 1,
+      "accuracy": 0.3333333333333333,
+      "ci95": [
+        0.0614903152761605,
+        0.7923450448735121
+      ],
+      "share_of_gain_removed": 0.5,
+      "share_ci95": [
+        0.0,
+        1.0
+      ]
+    },
+    "C2-ablate-target-heads": {
+      "correct": 3,
+      "accuracy": 1.0,
+      "ci95": [
+        0.43849391955098227,
+        1.0
+      ],
+      "share_of_gain_removed": -0.5000000000000001,
+      "share_ci95": [
+        -2.0000000000000004,
+        0.0
+      ]
+    },
+    "C2-ablate-control-heads": {
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "ci95": [
+        0.2076549551264879,
+        0.9385096847238394
+      ],
+      "share_of_gain_removed": 0.0,
+      "share_ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "C0-ablate-target-heads": {
+      "correct": 0,
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.5615060804490177
+      ]
+    },
+    "C0-ablate-control-heads": {
+      "correct": 0,
+      "accuracy": 0.0,
+      "ci95": [
+        0.0,
+        0.5615060804490177
+      ]
+    }
+  },
+  "tests": [
+    {
+      "a": "C2-block-contiguous",
+      "b": "C2",
+      "a_only_correct": 0,
+      "b_only_correct": 1,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false
+    },
+    {
+      "a": "C2-block-contiguous",
+      "b": "C2-block-q1",
+      "a_only_correct": 1,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false
+    },
+    {
+      "a": "C2-block-q1-from-n2",
+      "b": "C2",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false
+    },
+    {
+      "a": "C2-block-q1-from-n2",
+      "b": "C2-block-q1",
+      "a_only_correct": 2,
+      "b_only_correct": 0,
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "significant_holm": false
+    },
+    {
+      "a": "C2-block-q1-from-q2",
+      "b": "C2",
+      "a_only_correct": 0,
+      "b_only_correct": 1,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false
+    },
+    {
+      "a": "C2-block-q1-from-q2",
+      "b": "C2-block-q1",
+      "a_only_correct": 1,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false
+    },
+    {
+      "a": "C2-ablate-target-heads",
+      "b": "C2",
+      "a_only_correct": 1,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false
+    },
+    {
+      "a": "C2-ablate-control-heads",
+      "b": "C2",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false
+    },
+    {
+      "a": "C2-ablate-target-heads",
+      "b": "C2-ablate-control-heads",
+      "a_only_correct": 1,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false
+    },
+    {
+      "a": "C0-ablate-target-heads",
+      "b": "C0",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false
+    },
+    {
+      "a": "C0-ablate-control-heads",
+      "b": "C0",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false
+    }
+  ],
+  "target_heads": [
+    7,
+    8,
+    12,
+    15
+  ],
+  "control_heads": [
+    0,
+    1,
+    2,
+    11
+  ],
+  "layer": 31
+}

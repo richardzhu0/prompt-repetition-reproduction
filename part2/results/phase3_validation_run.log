@@ -1,0 +1,64 @@
+=== PART 2 PHASE 3: Qwen2.5-3B-Instruct, 20 names, 300 questions ===
+Loaded in 60 s on mps
+MPS memory after loading: 11.5 GB allocated, 12.2 GB held by the driver, recommended limit 13.3 GB
+
+Token segments, question 0, C2:
+  prefix   30 tokens  first '<|im_start|>' last '\n'
+  N1       67 tokens  first 'Here'         last '\n'
+  Q1        9 tokens  first 'What'         last '?\n'
+  N2       67 tokens  first 'Here'         last '\n'
+  Q2        9 tokens  first 'What'         last '?'
+  suffix    5 tokens  first '<|im_end|>'   last '\n'
+  target name in N1: [' John', ' Scott']
+  target name in N2: [' John', ' Scott']
+  Q1 tokens: ['What', "'s", ' the', ' ', '1', '0', 'th', ' name', '?\n']
+  block all    :   5776 blocked pairs, 76 copy-1 tokens hidden from copy 2
+  block q1     :    684 blocked pairs, 9 copy-1 tokens hidden from copy 2
+  block n1     :   5092 blocked pairs, 67 copy-1 tokens hidden from copy 2
+  block random :    684 blocked pairs, 9 copy-1 tokens hidden from copy 2
+  Tokens spanning two segments, all questions: 0
+
+1. Determinism: C0 twice on 20 questions (standard generate)
+   20/20 identical between the two passes; 20/20 identical to Phase 2
+
+2. Custom-mask loop, nothing blocked, C2 on 300 questions
+   25/300 done, 0 mismatches, 0.60 s/question
+   50/300 done, 0 mismatches, 0.60 s/question
+   75/300 done, 0 mismatches, 0.60 s/question
+   100/300 done, 0 mismatches, 0.59 s/question
+   125/300 done, 0 mismatches, 0.60 s/question
+   150/300 done, 0 mismatches, 0.59 s/question
+   175/300 done, 0 mismatches, 0.60 s/question
+   200/300 done, 0 mismatches, 0.60 s/question
+   225/300 done, 0 mismatches, 0.60 s/question
+   250/300 done, 0 mismatches, 0.60 s/question
+   275/300 done, 0 mismatches, 0.60 s/question
+   300/300 done, 0 mismatches, 0.60 s/question
+   300/300 identical to Phase 2 token for token; blocked pairs in total: 0
+
+3. Blocking code ('all') applied to 1x prompts, C0 on 300 questions
+   25/300 done, 0 mismatches, 0.48 s/question
+   50/300 done, 0 mismatches, 0.47 s/question
+   75/300 done, 0 mismatches, 0.47 s/question
+   100/300 done, 0 mismatches, 0.47 s/question
+   125/300 done, 0 mismatches, 0.47 s/question
+   150/300 done, 0 mismatches, 0.47 s/question
+   175/300 done, 0 mismatches, 0.47 s/question
+   200/300 done, 0 mismatches, 0.47 s/question
+   225/300 done, 0 mismatches, 0.47 s/question
+   250/300 done, 0 mismatches, 0.47 s/question
+   275/300 done, 0 mismatches, 0.47 s/question
+   300/300 done, 0 mismatches, 0.47 s/question
+   300/300 identical to Phase 2 token for token; blocked pairs in total: 0
+
+4. Blocks take effect: attention weights under each block, first 5 questions
+   block all    : largest attention weight on a blocked pair = 0
+   block q1     : largest attention weight on a blocked pair = 0
+   block n1     : largest attention weight on a blocked pair = 0
+   block random : largest attention weight on a blocked pair = 0
+   largest deviation of an attention row from summing to 1: 5.4e-07
+
+VALIDATION PASSED. Saved phase3_open_qwen2.5-3b_n20_validation.json
+MPS memory at the end: 11.5 GB allocated, 12.2 GB held by the driver, recommended limit 13.3 GB
+
+=== DONE ===

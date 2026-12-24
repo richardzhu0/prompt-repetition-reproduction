@@ -1,0 +1,19 @@
+=== PART 2 PHASE 3: Qwen2.5-3B-Instruct, 20 names, 300 questions ===
+Loaded in 46 s on mps
+MPS memory after loading: 11.5 GB allocated, 12.2 GB held by the driver, recommended limit 13.3 GB
+  25/300 questions
+  50/300 questions
+  75/300 questions
+  100/300 questions
+  125/300 questions
+  150/300 questions
+  175/300 questions
+  200/300 questions
+  225/300 questions
+  250/300 questions
+  275/300 questions
+  300/300 questions
+  Saved phase3_open_qwen2.5-3b_n20_attention.npz: arrays are [questions, layers, heads] (attention mass, summed over key tokens)
+MPS memory at the end: 11.5 GB allocated, 12.2 GB held by the driver, recommended limit 13.3 GB
+
+=== DONE ===

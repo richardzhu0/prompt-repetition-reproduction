@@ -1,0 +1,238 @@
+{
+  "model": "gemini-3.6-flash",
+  "thinking": "minimal",
+  "n_questions": 2,
+  "alpha": 0.1,
+  "correction": "holm",
+  "conditions": {
+    "C0": {
+      "prompt": "NQ",
+      "correct": 2,
+      "n": 2,
+      "accuracy": 1.0,
+      "none": 0,
+      "error": 0,
+      "blocked": 0
+    },
+    "C1": {
+      "prompt": "QN",
+      "correct": 2,
+      "n": 2,
+      "accuracy": 1.0,
+      "none": 0,
+      "error": 0,
+      "blocked": 0
+    },
+    "C2": {
+      "prompt": "NQNQ",
+      "correct": 2,
+      "n": 2,
+      "accuracy": 1.0,
+      "none": 0,
+      "error": 0,
+      "blocked": 0
+    },
+    "C3": {
+      "prompt": "QNQN",
+      "correct": 2,
+      "n": 2,
+      "accuracy": 1.0,
+      "none": 0,
+      "error": 0,
+      "blocked": 0
+    },
+    "C4": {
+      "prompt": "NQF",
+      "correct": 2,
+      "n": 2,
+      "accuracy": 1.0,
+      "none": 0,
+      "error": 0,
+      "blocked": 0
+    },
+    "C5": {
+      "prompt": "FNQ",
+      "correct": 2,
+      "n": 2,
+      "accuracy": 1.0,
+      "none": 0,
+      "error": 0,
+      "blocked": 0
+    },
+    "C6": {
+      "prompt": "NQQ",
+      "correct": 2,
+      "n": 2,
+      "accuracy": 1.0,
+      "none": 0,
+      "error": 0,
+      "blocked": 0
+    },
+    "C7": {
+      "prompt": "NQN",
+      "correct": 2,
+      "n": 2,
+      "accuracy": 1.0,
+      "none": 0,
+      "error": 0,
+      "blocked": 0
+    }
+  },
+  "comparisons": [
+    {
+      "a": "C1",
+      "b": "C0",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C2",
+      "b": "C0",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C3",
+      "b": "C0",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C4",
+      "b": "C0",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C5",
+      "b": "C0",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C6",
+      "b": "C0",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C7",
+      "b": "C0",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C1",
+      "b": "C2",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C3",
+      "b": "C2",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C4",
+      "b": "C2",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C5",
+      "b": "C2",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C6",
+      "b": "C2",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    },
+    {
+      "a": "C7",
+      "b": "C2",
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false,
+      "accuracy_diff": 0.0
+    }
+  ],
+  "duplicate_target_question_ids": [],
+  "usage": {
+    "calls": 16,
+    "calls_with_usage": 16,
+    "prompt": 4788,
+    "output": 32,
+    "thoughts": 0,
+    "usd": 0.003711,
+    "prices_used": {
+      "input": 0.75,
+      "output": 3.75
+    }
+  },
+  "part1_noise_floor": {
+    "baseline_correct": [
+      54,
+      50,
+      51
+    ],
+    "repetition_correct": [
+      73,
+      74,
+      73
+    ]
+  }
+}

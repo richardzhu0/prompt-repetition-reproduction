@@ -1,0 +1,16 @@
+{
+  "n_questions": 50,
+  "task": {
+    "keep": 20,
+    "position": 10,
+    "question": "What's the 10th name?",
+    "tag": "_n20"
+  },
+  "C0_correct": 6,
+  "C2_correct": 33,
+  "mcnemar": {
+    "a_only_correct": 28,
+    "b_only_correct": 1,
+    "p_raw": 1.1175870895385742e-07
+  }
+}

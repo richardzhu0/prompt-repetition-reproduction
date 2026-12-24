@@ -1,0 +1,376 @@
+=== PART 2 PHASE 2: Qwen2.5-1.5B-Instruct (local, greedy), 20 names, "What's the 10th name?" ===
+Loaded in 5 s on mps: float32, eager attention, torch 2.15.0, transformers 5.27.1
+MPS memory after loading: 5.8 GB allocated, 5.9 GB held by the driver, recommended limit 13.3 GB
+Prepared 300 questions x 8 conditions. Filler match (filler - query, Qwen tokens): min +0, max +0
+Duplicate-target questions in this set (Ambiguity #14): [190, 207]
+
+Exact model input for question 0, C0 (chat template applied):
+<|im_start|>system
+Output only the name. No explanation, no punctuation, no list number, no position, just the name.<|im_end|>
+<|im_start|>user
+Here's a list of names:
+Joseph Johnson, Andrew Thomas, Donald Rodriguez, Richard Wright, David Nguyen, Jessica Williams, John Garcia, Mark Anderson, Betty Hill, John Scott, Anthony Wright, Susan Anderson, Sarah Nguyen, Andrew Smith, Daniel Ramirez, Patricia Moore, Charles Wilson, Patricia Miller, David Harris, Richard Thompson
+What's the 10th name?<|im_end|>
+<|im_start|>assistant
+
+
+Running 2400 generations (minus any already saved)...
+  Question 1/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'John Scott', 3.0 s/question)
+  Question 2/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Jessica Hill', 2.7 s/question)
+  Question 3/300: C0✗ C1✗ C2✓ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Lisa Clark', 2.6 s/question)
+  Question 4/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Mary Jones', 2.6 s/question)
+  Question 5/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✓ C6✗ C7✗ (answer 'Karen Thompson', 2.6 s/question)
+  Question 6/300: C0✓ C1✓ C2✓ C3✓ C4✗ C5✓ C6✓ C7✓ (answer 'Karen Clark', 2.6 s/question)
+  Question 7/300: C0✗ C1✓ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Dorothy Johnson', 2.6 s/question)
+  Question 8/300: C0✗ C1✓ C2✗ C3✓ C4✗ C5✗ C6✗ C7✗ (answer 'Donna Harris', 2.6 s/question)
+  Question 9/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Charles Martinez', 2.6 s/question)
+  Question 10/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Nancy Garcia', 2.6 s/question)
+  Question 11/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Dorothy Harris', 2.6 s/question)
+  Question 12/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Dorothy Thompson', 2.6 s/question)
+  Question 13/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Nancy Flores', 2.5 s/question)
+  Question 14/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Margaret Jackson', 2.5 s/question)
+  Question 15/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Michael Martinez', 2.5 s/question)
+  Question 16/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Anthony Lopez', 2.5 s/question)
+  Question 17/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Margaret Garcia', 2.5 s/question)
+  Question 18/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Lisa Rodriguez', 2.5 s/question)
+  Question 19/300: C0✓ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joseph White', 2.5 s/question)
+  Question 20/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Sandra Jackson', 2.5 s/question)
+  Question 21/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Daniel Lewis', 2.5 s/question)
+  Question 22/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Betty Williams', 2.5 s/question)
+  Question 23/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Andrew Jackson', 2.5 s/question)
+  Question 24/300: C0✓ C1✓ C2✗ C3✗ C4✓ C5✓ C6✓ C7✗ (answer 'Richard Lopez', 2.5 s/question)
+  Question 25/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kenneth Clark', 2.6 s/question)
+  Question 26/300: C0✗ C1✓ C2✗ C3✓ C4✗ C5✗ C6✗ C7✗ (answer 'Michael Scott', 2.6 s/question)
+  Question 27/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Michael Smith', 2.6 s/question)
+  Question 28/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'David Allen', 2.6 s/question)
+  Question 29/300: C0✗ C1✗ C2✗ C3✗ C4✓ C5✗ C6✗ C7✗ (answer 'Richard Rodriguez', 2.6 s/question)
+  Question 30/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Richard Jackson', 2.6 s/question)
+  Question 31/300: C0✓ C1✓ C2✗ C3✗ C4✗ C5✓ C6✗ C7✗ (answer 'Nancy Wright', 2.6 s/question)
+  Question 32/300: C0✗ C1✓ C2✗ C3✓ C4✗ C5✗ C6✗ C7✗ (answer 'Mary Thomas', 2.6 s/question)
+  Question 33/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Margaret Torres', 2.6 s/question)
+  Question 34/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'David Ramirez', 2.6 s/question)
+  Question 35/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Sandra Thomas', 2.6 s/question)
+  Question 36/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joseph Smith', 2.6 s/question)
+  Question 37/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Mary Thompson', 2.6 s/question)
+  Question 38/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Susan Hernandez', 2.6 s/question)
+  Question 39/300: C0✓ C1✓ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'David Thompson', 2.6 s/question)
+  Question 40/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Richard Anderson', 2.6 s/question)
+  Question 41/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Ashley Hill', 2.6 s/question)
+  Question 42/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Daniel Torres', 2.6 s/question)
+  Question 43/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Richard Young', 2.6 s/question)
+  Question 44/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Margaret King', 2.6 s/question)
+  Question 45/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Robert Nguyen', 2.6 s/question)
+  Question 46/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Mary Scott', 2.6 s/question)
+  Question 47/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Mary Allen', 2.6 s/question)
+  Question 48/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Michael Scott', 2.6 s/question)
+  Question 49/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Dorothy Martinez', 2.6 s/question)
+  Question 50/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Lisa Hernandez', 2.6 s/question)
+  Question 51/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Matthew White', 2.6 s/question)
+  Question 52/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kenneth Perez', 2.6 s/question)
+  Question 53/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Mark Harris', 2.6 s/question)
+  Question 54/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Elizabeth Jones', 2.6 s/question)
+  Question 55/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Jessica Jackson', 2.6 s/question)
+  Question 56/300: C0✓ C1✗ C2✗ C3✗ C4✗ C5✗ C6✓ C7✗ (answer 'Joseph Taylor', 2.6 s/question)
+  Question 57/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Susan Lee', 2.6 s/question)
+  Question 58/300: C0✗ C1✓ C2✗ C3✗ C4✗ C5✗ C6✓ C7✗ (answer 'Kenneth Hill', 2.6 s/question)
+  Question 59/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Ashley Gonzalez', 2.6 s/question)
+  Question 60/300: C0✗ C1✗ C2✗ C3✓ C4✗ C5✗ C6✗ C7✗ (answer 'Betty Robinson', 2.6 s/question)
+  Question 61/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Matthew Harris', 2.6 s/question)
+  Question 62/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Ashley Harris', 2.6 s/question)
+  Question 63/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Margaret Garcia', 2.6 s/question)
+  Question 64/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Robert Moore', 2.6 s/question)
+  Question 65/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Jessica Sanchez', 2.6 s/question)
+  Question 66/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Michael Garcia', 2.6 s/question)
+  Question 67/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Robert Williams', 2.6 s/question)
+  Question 68/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Daniel Robinson', 2.6 s/question)
+  Question 69/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Donna Sanchez', 2.6 s/question)
+  Question 70/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Donald Jones', 2.6 s/question)
+  Question 71/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✓ C6✗ C7✗ (answer 'Sandra Allen', 2.6 s/question)
+  Question 72/300: C0✗ C1✓ C2✓ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Lisa Robinson', 2.6 s/question)
+  Question 73/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Jessica Moore', 2.6 s/question)
+  Question 74/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Mary Thompson', 2.6 s/question)
+  Question 75/300: C0✗ C1✓ C2✗ C3✓ C4✗ C5✗ C6✗ C7✗ (answer 'Kimberly Harris', 2.6 s/question)
+  Question 76/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Patricia Hernandez', 2.6 s/question)
+  Question 77/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Matthew Lewis', 2.6 s/question)
+  Question 78/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joshua Flores', 2.6 s/question)
+  Question 79/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'John Walker', 2.6 s/question)
+  Question 80/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joseph Martinez', 2.6 s/question)
+  Question 81/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'David Thomas', 2.6 s/question)
+  Question 82/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Jessica Wilson', 2.6 s/question)
+  Question 83/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Karen Ramirez', 2.6 s/question)
+  Question 84/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Dorothy Hill', 2.6 s/question)
+  Question 85/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Anthony Davis', 2.6 s/question)
+  Question 86/300: C0✗ C1✗ C2✗ C3✗ C4✓ C5✗ C6✗ C7✗ (answer 'Emily Young', 2.6 s/question)
+  Question 87/300: C0✓ C1✗ C2✓ C3✓ C4✗ C5✓ C6✗ C7✓ (answer 'Mary Sanchez', 2.6 s/question)
+  Question 88/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'David Garcia', 2.6 s/question)
+  Question 89/300: C0✓ C1✗ C2✓ C3✓ C4✗ C5✓ C6✓ C7✗ (answer 'Patricia Wright', 2.6 s/question)
+  Question 90/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Lisa Johnson', 2.6 s/question)
+  Question 91/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joseph Robinson', 2.6 s/question)
+  Question 92/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Steven Miller', 2.6 s/question)
+  Question 93/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Charles Brown', 2.6 s/question)
+  Question 94/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Mary Hill', 2.6 s/question)
+  Question 95/300: C0✗ C1✗ C2✗ C3✗ C4✓ C5✗ C6✗ C7✗ (answer 'William White', 2.6 s/question)
+  Question 96/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Anthony Jones', 2.6 s/question)
+  Question 97/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Karen Johnson', 2.6 s/question)
+  Question 98/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'James Harris', 2.6 s/question)
+  Question 99/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kimberly Scott', 2.6 s/question)
+  Question 100/300: C0✓ C1✗ C2✓ C3✗ C4✗ C5✗ C6✓ C7✗ (answer 'Paul Hill', 2.6 s/question)
+  Question 101/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Andrew Young', 2.6 s/question)
+  Question 102/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Barbara Scott', 2.6 s/question)
+  Question 103/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Thomas Lewis', 2.6 s/question)
+  Question 104/300: C0✗ C1✓ C2✗ C3✗ C4✗ C5✗ C6✓ C7✗ (answer 'David Scott', 2.6 s/question)
+  Question 105/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joseph Lopez', 2.6 s/question)
+  Question 106/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Betty Thompson', 2.6 s/question)
+  Question 107/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Barbara Rodriguez', 2.6 s/question)
+  Question 108/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'James Scott', 2.6 s/question)
+  Question 109/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✓ C6✗ C7✗ (answer 'Kenneth Williams', 2.6 s/question)
+  Question 110/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Sandra Perez', 2.6 s/question)
+  Question 111/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Patricia Rodriguez', 2.6 s/question)
+  Question 112/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Andrew Garcia', 2.6 s/question)
+  Question 113/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Patricia Jackson', 2.6 s/question)
+  Question 114/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✓ C6✗ C7✗ (answer 'Mark Walker', 2.6 s/question)
+  Question 115/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'John Martin', 2.6 s/question)
+  Question 116/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Margaret Hernandez', 2.6 s/question)
+  Question 117/300: C0✗ C1✗ C2✗ C3✗ C4✓ C5✗ C6✗ C7✗ (answer 'Margaret Allen', 2.6 s/question)
+  Question 118/300: C0✗ C1✗ C2✓ C3✗ C4✓ C5✗ C6✗ C7✗ (answer 'Ashley Moore', 2.6 s/question)
+  Question 119/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kimberly Clark', 2.6 s/question)
+  Question 120/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Elizabeth Lopez', 2.6 s/question)
+  Question 121/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Patricia King', 2.6 s/question)
+  Question 122/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Barbara Ramirez', 2.6 s/question)
+  Question 123/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joseph Jones', 2.6 s/question)
+  Question 124/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Dorothy Allen', 2.6 s/question)
+  Question 125/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Michael Hill', 2.6 s/question)
+  Question 126/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kimberly Smith', 2.6 s/question)
+  Question 127/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Emily Perez', 2.6 s/question)
+  Question 128/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Robert Hill', 2.6 s/question)
+  Question 129/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Thomas Wright', 2.6 s/question)
+  Question 130/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Mark Ramirez', 2.6 s/question)
+  Question 131/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Jessica Jones', 2.6 s/question)
+  Question 132/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Linda Wright', 2.6 s/question)
+  Question 133/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Richard Scott', 2.6 s/question)
+  Question 134/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'William Smith', 2.6 s/question)
+  Question 135/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Paul Davis', 2.6 s/question)
+  Question 136/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Andrew Scott', 2.6 s/question)
+  Question 137/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Patricia Perez', 2.6 s/question)
+  Question 138/300: C0✗ C1✓ C2✗ C3✓ C4✓ C5✓ C6✗ C7✗ (answer 'Jennifer Young', 2.6 s/question)
+  Question 139/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Paul Ramirez', 2.6 s/question)
+  Question 140/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Donald Jones', 2.6 s/question)
+  Question 141/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'James Wright', 2.6 s/question)
+  Question 142/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Linda Clark', 2.6 s/question)
+  Question 143/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Linda Williams', 2.6 s/question)
+  Question 144/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Lisa Young', 2.6 s/question)
+  Question 145/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Barbara Brown', 2.6 s/question)
+  Question 146/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Margaret Ramirez', 2.6 s/question)
+  Question 147/300: C0✓ C1✗ C2✓ C3✗ C4✓ C5✓ C6✓ C7✗ (answer 'Jennifer White', 2.6 s/question)
+  Question 148/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Charles Anderson', 2.6 s/question)
+  Question 149/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Charles Torres', 2.6 s/question)
+  Question 150/300: C0✗ C1✗ C2✗ C3✗ C4✓ C5✗ C6✗ C7✗ (answer 'Donald King', 2.6 s/question)
+  Question 151/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Donald Lee', 2.6 s/question)
+  Question 152/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Thomas Lee', 2.6 s/question)
+  Question 153/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Paul Young', 2.6 s/question)
+  Question 154/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Dorothy Wright', 2.6 s/question)
+  Question 155/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Andrew Gonzalez', 2.6 s/question)
+  Question 156/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Susan King', 2.6 s/question)
+  Question 157/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Donna Clark', 2.6 s/question)
+  Question 158/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Patricia Garcia', 2.6 s/question)
+  Question 159/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kimberly Robinson', 2.6 s/question)
+  Question 160/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Daniel Williams', 2.6 s/question)
+  Question 161/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Patricia Torres', 2.6 s/question)
+  Question 162/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joseph Brown', 2.6 s/question)
+  Question 163/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Elizabeth Wilson', 2.6 s/question)
+  Question 164/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Charles Taylor', 2.6 s/question)
+  Question 165/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Patricia Wright', 2.6 s/question)
+  Question 166/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Barbara Williams', 2.6 s/question)
+  Question 167/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'William Garcia', 2.6 s/question)
+  Question 168/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kenneth Young', 2.6 s/question)
+  Question 169/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joseph Harris', 2.6 s/question)
+  Question 170/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Emily Harris', 2.6 s/question)
+  Question 171/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kenneth Martinez', 2.6 s/question)
+  Question 172/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Emily White', 2.6 s/question)
+  Question 173/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Charles Harris', 2.6 s/question)
+  Question 174/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Michael Ramirez', 2.6 s/question)
+  Question 175/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Susan Thomas', 2.6 s/question)
+  Question 176/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Robert Robinson', 2.6 s/question)
+  Question 177/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joseph Lewis', 2.6 s/question)
+  Question 178/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Charles Moore', 2.6 s/question)
+  Question 179/300: C0✓ C1✓ C2✓ C3✓ C4✓ C5✗ C6✗ C7✗ (answer 'Donna Harris', 2.6 s/question)
+  Question 180/300: C0✗ C1✓ C2✗ C3✗ C4✓ C5✓ C6✗ C7✗ (answer 'Jennifer Martin', 2.6 s/question)
+  Question 181/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Sandra Jones', 2.6 s/question)
+  Question 182/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Charles Clark', 2.6 s/question)
+  Question 183/300: C0✗ C1✓ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'John Garcia', 2.6 s/question)
+  Question 184/300: C0✗ C1✗ C2✗ C3✗ C4✓ C5✓ C6✗ C7✗ (answer 'Donna King', 2.6 s/question)
+  Question 185/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Karen Flores', 2.6 s/question)
+  Question 186/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Margaret Torres', 2.6 s/question)
+  Question 187/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joshua Scott', 2.6 s/question)
+  Question 188/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Mark Martin', 2.6 s/question)
+  Question 189/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Emily Jones', 2.6 s/question)
+  Question 190/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joshua Taylor', 2.6 s/question)
+  Question 191/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Linda Smith', 2.6 s/question)
+  Question 192/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Margaret Torres', 2.6 s/question)
+  Question 193/300: C0✓ C1✗ C2✗ C3✗ C4✗ C5✗ C6✓ C7✗ (answer 'Kenneth Taylor', 2.6 s/question)
+  Question 194/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joshua Hernandez', 2.6 s/question)
+  Question 195/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Michael Harris', 2.6 s/question)
+  Question 196/300: C0✓ C1✓ C2✓ C3✓ C4✓ C5✓ C6✓ C7✓ (answer 'Nancy Robinson', 2.6 s/question)
+  Question 197/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Daniel Nguyen', 2.6 s/question)
+  Question 198/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Anthony White', 2.6 s/question)
+  Question 199/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Lisa Miller', 2.6 s/question)
+  Question 200/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Charles Garcia', 2.6 s/question)
+  Question 201/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Donna Lewis', 2.6 s/question)
+  Question 202/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Elizabeth Nguyen', 2.6 s/question)
+  Question 203/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joshua Jones', 2.6 s/question)
+  Question 204/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Mary Perez', 2.6 s/question)
+  Question 205/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Thomas Lopez', 2.6 s/question)
+  Question 206/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Matthew Martin', 2.6 s/question)
+  Question 207/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Sandra Wilson', 2.6 s/question)
+  Question 208/300: C0✗ C1✓ C2✗ C3✓ C4✗ C5✗ C6✗ C7✗ (answer 'Barbara Davis', 2.6 s/question)
+  Question 209/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Sandra Torres', 2.6 s/question)
+  Question 210/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Michael Taylor', 2.6 s/question)
+  Question 211/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'James Smith', 2.6 s/question)
+  Question 212/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Elizabeth White', 2.6 s/question)
+  Question 213/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kenneth Flores', 2.7 s/question)
+  Question 214/300: C0✓ C1✓ C2✓ C3✗ C4✗ C5✓ C6✓ C7✗ (answer 'Karen Wright', 2.7 s/question)
+  Question 215/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Dorothy Young', 2.7 s/question)
+  Question 216/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Thomas Miller', 2.7 s/question)
+  Question 217/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Anthony Anderson', 2.7 s/question)
+  Question 218/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Emily Allen', 2.7 s/question)
+  Question 219/300: C0✗ C1✓ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Michael Davis', 2.7 s/question)
+  Question 220/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'James Jackson', 2.7 s/question)
+  Question 221/300: C0✗ C1✓ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Richard Thomas', 2.7 s/question)
+  Question 222/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Daniel Ramirez', 2.7 s/question)
+  Question 223/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Dorothy Ramirez', 2.7 s/question)
+  Question 224/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Daniel Miller', 2.7 s/question)
+  Question 225/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Susan Wilson', 2.7 s/question)
+  Question 226/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'David Lopez', 2.7 s/question)
+  Question 227/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Nancy Jackson', 2.7 s/question)
+  Question 228/300: C0✗ C1✓ C2✗ C3✓ C4✗ C5✗ C6✗ C7✗ (answer 'Dorothy Martinez', 2.7 s/question)
+  Question 229/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'James Williams', 2.7 s/question)
+  Question 230/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Ashley Smith', 2.7 s/question)
+  Question 231/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Sandra Thomas', 2.7 s/question)
+  Question 232/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kenneth Lee', 2.7 s/question)
+  Question 233/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Jessica White', 2.7 s/question)
+  Question 234/300: C0✓ C1✓ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Donna Thompson', 2.7 s/question)
+  Question 235/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Ashley Ramirez', 2.7 s/question)
+  Question 236/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Jennifer King', 2.7 s/question)
+  Question 237/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'David Smith', 2.7 s/question)
+  Question 238/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Steven Jackson', 2.7 s/question)
+  Question 239/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kimberly Allen', 2.7 s/question)
+  Question 240/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kenneth Smith', 2.7 s/question)
+  Question 241/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'James Robinson', 2.7 s/question)
+  Question 242/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Sarah Scott', 2.7 s/question)
+  Question 243/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Dorothy Robinson', 2.7 s/question)
+  Question 244/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'William Young', 2.7 s/question)
+  Question 245/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Nancy Wilson', 2.7 s/question)
+  Question 246/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Margaret Martinez', 2.7 s/question)
+  Question 247/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Margaret Perez', 2.7 s/question)
+  Question 248/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joseph Thomas', 2.7 s/question)
+  Question 249/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Linda Torres', 2.7 s/question)
+  Question 250/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Thomas Thompson', 2.7 s/question)
+  Question 251/300: C0✗ C1✗ C2✓ C3✓ C4✗ C5✗ C6✗ C7✓ (answer 'Ashley Sanchez', 2.7 s/question)
+  Question 252/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Jennifer Brown', 2.7 s/question)
+  Question 253/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kenneth Thomas', 2.7 s/question)
+  Question 254/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Anthony Hernandez', 2.7 s/question)
+  Question 255/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Mark Lee', 2.7 s/question)
+  Question 256/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joseph Clark', 2.7 s/question)
+  Question 257/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Jessica Perez', 2.7 s/question)
+  Question 258/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Lisa Hernandez', 2.7 s/question)
+  Question 259/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Elizabeth Hernandez', 2.7 s/question)
+  Question 260/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Charles Allen', 2.7 s/question)
+  Question 261/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Daniel White', 2.7 s/question)
+  Question 262/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Barbara Clark', 2.7 s/question)
+  Question 263/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Patricia Flores', 2.7 s/question)
+  Question 264/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Andrew Lewis', 2.7 s/question)
+  Question 265/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Elizabeth Moore', 2.7 s/question)
+  Question 266/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Sarah Jones', 2.7 s/question)
+  Question 267/300: C0✗ C1✓ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Robert Rodriguez', 2.7 s/question)
+  Question 268/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Paul Martin', 2.7 s/question)
+  Question 269/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Sarah Walker', 2.7 s/question)
+  Question 270/300: C0✗ C1✓ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joshua Rodriguez', 2.7 s/question)
+  Question 271/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Matthew Lewis', 2.7 s/question)
+  Question 272/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Matthew Taylor', 2.7 s/question)
+  Question 273/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Barbara Flores', 2.7 s/question)
+  Question 274/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Susan Walker', 2.7 s/question)
+  Question 275/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Emily Harris', 2.7 s/question)
+  Question 276/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Mary Lewis', 2.7 s/question)
+  Question 277/300: C0✓ C1✓ C2✗ C3✗ C4✗ C5✓ C6✓ C7✗ (answer 'David Perez', 2.7 s/question)
+  Question 278/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Barbara Clark', 2.7 s/question)
+  Question 279/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kenneth Taylor', 2.7 s/question)
+  Question 280/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Susan Scott', 2.7 s/question)
+  Question 281/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kenneth Perez', 2.7 s/question)
+  Question 282/300: C0✗ C1✓ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'David Hernandez', 2.7 s/question)
+  Question 283/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'James Wilson', 2.7 s/question)
+  Question 284/300: C0✓ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kenneth Martinez', 2.7 s/question)
+  Question 285/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Emily Ramirez', 2.7 s/question)
+  Question 286/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Charles Smith', 2.7 s/question)
+  Question 287/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Robert Lopez', 2.7 s/question)
+  Question 288/300: C0✗ C1✗ C2✗ C3✓ C4✗ C5✗ C6✓ C7✓ (answer 'Donna Sanchez', 2.7 s/question)
+  Question 289/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Jennifer Thomas', 2.7 s/question)
+  Question 290/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Donna Miller', 2.7 s/question)
+  Question 291/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✓ C6✗ C7✗ (answer 'Nancy Scott', 2.7 s/question)
+  Question 292/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Linda Smith', 2.7 s/question)
+  Question 293/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Dorothy Brown', 2.7 s/question)
+  Question 294/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Joseph Garcia', 2.7 s/question)
+  Question 295/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Sandra Torres', 2.7 s/question)
+  Question 296/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Lisa Thomas', 2.7 s/question)
+  Question 297/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Patricia Moore', 2.7 s/question)
+  Question 298/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Kimberly Davis', 2.7 s/question)
+  Question 299/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Patricia Walker', 2.7 s/question)
+  Question 300/300: C0✗ C1✗ C2✗ C3✗ C4✗ C5✗ C6✗ C7✗ (answer 'Emily White', 2.7 s/question)
+MPS memory after generation: 5.8 GB allocated, 5.9 GB held by the driver, recommended limit 13.3 GB
+
+══ Phase 2: Qwen2.5-1.5B-Instruct, greedy, NameIndex, 20 names, position 10 ══
+
+All questions: 300 questions
+ID  prompt         accuracy  NONE  BLOCKED  hit 30-token cap
+C0  NQ         17/300 (  5.7%)     0        0                 0
+C1  QN         27/300 (  9.0%)     0        0                 0
+C2  NQNQ       12/300 (  4.0%)     0        0                 0
+C3  QNQN       15/300 (  5.0%)     0        0                 0
+C4  NQF        13/300 (  4.3%)     0        0                 0
+C5  FNQ        17/300 (  5.7%)     0        0                 0
+C6  NQQ        13/300 (  4.3%)     0        0                 0
+C7  NQN         5/300 (  1.7%)     0        0                 0
+
+First 75 questions (cut from the Part 1 lists): 75 questions
+ID  prompt         accuracy  NONE  BLOCKED  hit 30-token cap
+C0  NQ          6/75 (  8.0%)     0        0                 0
+C1  QN         11/75 ( 14.7%)     0        0                 0
+C2  NQNQ        3/75 (  4.0%)     0        0                 0
+C3  QNQN        6/75 (  8.0%)     0        0                 0
+C4  NQF         2/75 (  2.7%)     0        0                 0
+C5  FNQ         5/75 (  6.7%)     0        0                 0
+C6  NQQ         4/75 (  5.3%)     0        0                 0
+C7  NQN         1/75 (  1.3%)     0        0                 0
+
+Main test, C2 NQNQ vs C0 NQ (exact McNemar, two-sided): gain -1.7%, C2 only 4, C0 only 9, p = 0.2668
+Stop rule (p < 0.1 and gain >= 5% = 15 questions; gain here -5 questions): NO CLEAR GAIN, stop / try another model
+
+Secondary: McNemar (exact, two-sided), Holm across 13 comparisons, alpha = 0.1
+comparison                diff  a only  b only     p raw    p Holm  sig
+C1 QN vs C0 NQ           +3.3%      18       8    0.0755    0.7552  
+C2 NQNQ vs C0 NQ         -1.7%       4       9    0.2668    1.0000  
+C3 QNQN vs C0 NQ         -0.7%      10      12    0.8318    1.0000  
+C4 NQF vs C0 NQ          -1.3%       9      13    0.5235    1.0000  
+C5 FNQ vs C0 NQ          +0.0%       8       8    1.0000    1.0000  
+C6 NQQ vs C0 NQ          -1.3%       3       7    0.3438    1.0000  
+C7 NQN vs C0 NQ          -4.0%       2      14    0.0042    0.0544  *
+C1 QN vs C2 NQNQ         +5.0%      22       7    0.0081    0.0976  *
+C3 QNQN vs C2 NQNQ       +1.0%       9       6    0.6072    1.0000  
+C4 NQF vs C2 NQNQ        +0.3%       9       8    1.0000    1.0000  
+C5 FNQ vs C2 NQNQ        +1.7%      11       6    0.3323    1.0000  
+C6 NQQ vs C2 NQNQ        +0.3%       7       6    1.0000    1.0000  
+C7 NQN vs C2 NQNQ        -2.3%       1       8    0.0391    0.4297  
+
+Where the answers come from:
+  C0: 298/300 answers are list names; 99 within 2 places of position 10
+  C1: 299/300 answers are list names; 67 within 2 places of position 10
+  C2: 300/300 answers are list names; 45 within 2 places of position 10
+  C3: 300/300 answers are list names; 39 within 2 places of position 10
+  C4: 300/300 answers are list names; 65 within 2 places of position 10
+  C5: 299/300 answers are list names; 84 within 2 places of position 10
+  C6: 300/300 answers are list names; 74 within 2 places of position 10
+  C7: 300/300 answers are list names; 23 within 2 places of position 10
+
+Questions where the target name appears more than once (Ambiguity #14): [190, 207]
+Saved /Users/richardzhu/PycharmProjects/prompt-repetition-repro/part2/results/open_qwen2.5-1.5b_n20_summary.json
+
+=== ALL DONE ===

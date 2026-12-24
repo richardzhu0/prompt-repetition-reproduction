@@ -1,0 +1,272 @@
+{
+  "contiguous_verdict": "any solid block of copy 1 hurts",
+  "which_part_verdict": "copy 2's names need the question (the paper's mechanism)",
+  "heads_verdict": "mixed",
+  "name_attention": {
+    "all layers": {
+      "target": 0.029498348012566566,
+      "neighbours": 0.02734890580177307,
+      "wilcoxon_p": 1.5308382291229284e-22,
+      "diff_correct": 0.002037116326391697,
+      "diff_wrong": 0.0023353316355496645,
+      "mannwhitney_p": 0.4922216534614563
+    },
+    "layers 24-35": {
+      "target": 0.03518539294600487,
+      "neighbours": 0.02740970067679882,
+      "wilcoxon_p": 2.802596928649634e-44,
+      "diff_correct": 0.0077517349272966385,
+      "diff_wrong": 0.007815338671207428,
+      "mannwhitney_p": 0.9715116024017334
+    }
+  },
+  "name_profile_all_layers": [
+    0.05707286298274994,
+    0.04014584422111511,
+    0.03508993238210678,
+    0.03313574194908142,
+    0.03211011365056038,
+    0.030304500833153725,
+    0.028012212365865707,
+    0.02747756987810135,
+    0.02778920717537403,
+    0.029498327523469925,
+    0.026908688247203827,
+    0.024268001317977905,
+    0.023834923282265663,
+    0.02367871068418026,
+    0.023107638582587242,
+    0.022242385894060135,
+    0.023043574765324593,
+    0.022209331393241882,
+    0.022899368777871132,
+    0.050173792988061905
+  ],
+  "n_questions": 300,
+  "accuracy": {
+    "C0": {
+      "correct": 38,
+      "accuracy": 0.12666666666666668,
+      "ci95": [
+        0.09369172511697449,
+        0.16908203594800147
+      ]
+    },
+    "C2": {
+      "correct": 187,
+      "accuracy": 0.6233333333333333,
+      "ci95": [
+        0.5672673858683439,
+        0.6762805680655479
+      ]
+    },
+    "C2-block-q1": {
+      "correct": 35,
+      "accuracy": 0.11666666666666667,
+      "ci95": [
+        0.08509263799927805,
+        0.15793399166565264
+      ],
+      "share_of_gain_removed": 1.0201342281879195,
+      "share_ci95": [
+        0.94,
+        1.1079136690647482
+      ]
+    },
+    "C2-block-contiguous": {
+      "correct": 84,
+      "accuracy": 0.28,
+      "ci95": [
+        0.23221820291536688,
+        0.3333449062836369
+      ],
+      "share_of_gain_removed": 0.6912751677852349,
+      "share_ci95": [
+        0.5944005270092226,
+        0.7916736577181208
+      ]
+    },
+    "C2-block-q1-from-n2": {
+      "correct": 52,
+      "accuracy": 0.17333333333333334,
+      "ci95": [
+        0.13469996727082598,
+        0.22022707366102798
+      ],
+      "share_of_gain_removed": 0.9060402684563759,
+      "share_ci95": [
+        0.8137931034482759,
+        1.0066677852348993
+      ]
+    },
+    "C2-block-q1-from-q2": {
+      "correct": 152,
+      "accuracy": 0.5066666666666667,
+      "ci95": [
+        0.450365807743735,
+        0.5627989465229618
+      ],
+      "share_of_gain_removed": 0.23489932885906029,
+      "share_ci95": [
+        0.15094339622641503,
+        0.3190216681895314
+      ]
+    },
+    "C2-ablate-target-heads": {
+      "correct": 143,
+      "accuracy": 0.4766666666666667,
+      "ci95": [
+        0.4208006536261767,
+        0.5331227064403843
+      ],
+      "share_of_gain_removed": 0.29530201342281875,
+      "share_ci95": [
+        0.20252615789858772,
+        0.3868672003767365
+      ]
+    },
+    "C2-ablate-control-heads": {
+      "correct": 198,
+      "accuracy": 0.66,
+      "ci95": [
+        0.6046734114246599,
+        0.7112806909760647
+      ],
+      "share_of_gain_removed": -0.07382550335570486,
+      "share_ci95": [
+        -0.13475177304964517,
+        -0.020689655172413814
+      ]
+    },
+    "C0-ablate-target-heads": {
+      "correct": 38,
+      "accuracy": 0.12666666666666668,
+      "ci95": [
+        0.09369172511697449,
+        0.16908203594800147
+      ]
+    },
+    "C0-ablate-control-heads": {
+      "correct": 39,
+      "accuracy": 0.13,
+      "ci95": [
+        0.09657483743516235,
+        0.17278130076316203
+      ]
+    }
+  },
+  "tests": [
+    {
+      "a": "C2-block-contiguous",
+      "b": "C2",
+      "a_only_correct": 3,
+      "b_only_correct": 106,
+      "p_raw": 6.653856846264573e-28,
+      "p_holm": 5.988471161638116e-27,
+      "significant_holm": true
+    },
+    {
+      "a": "C2-block-contiguous",
+      "b": "C2-block-q1",
+      "a_only_correct": 62,
+      "b_only_correct": 13,
+      "p_raw": 8.396008067237178e-09,
+      "p_holm": 5.8772056470660246e-08,
+      "significant_holm": true
+    },
+    {
+      "a": "C2-block-q1-from-n2",
+      "b": "C2",
+      "a_only_correct": 2,
+      "b_only_correct": 137,
+      "p_raw": 2.792660040979414e-38,
+      "p_holm": 3.0719260450773554e-37,
+      "significant_holm": true
+    },
+    {
+      "a": "C2-block-q1-from-n2",
+      "b": "C2-block-q1",
+      "a_only_correct": 25,
+      "b_only_correct": 8,
+      "p_raw": 0.004551384132355452,
+      "p_holm": 0.018205536529421806,
+      "significant_holm": true
+    },
+    {
+      "a": "C2-block-q1-from-q2",
+      "b": "C2",
+      "a_only_correct": 9,
+      "b_only_correct": 44,
+      "p_raw": 1.220851017613711e-06,
+      "p_holm": 6.104255088068555e-06,
+      "significant_holm": true
+    },
+    {
+      "a": "C2-block-q1-from-q2",
+      "b": "C2-block-q1",
+      "a_only_correct": 117,
+      "b_only_correct": 0,
+      "p_raw": 1.2037062152420224e-35,
+      "p_holm": 1.2037062152420224e-34,
+      "significant_holm": true
+    },
+    {
+      "a": "C2-ablate-target-heads",
+      "b": "C2",
+      "a_only_correct": 10,
+      "b_only_correct": 54,
+      "p_raw": 1.9964982237862146e-08,
+      "p_holm": 1.1978989342717287e-07,
+      "significant_holm": true
+    },
+    {
+      "a": "C2-ablate-control-heads",
+      "b": "C2",
+      "a_only_correct": 14,
+      "b_only_correct": 3,
+      "p_raw": 0.012725830078125,
+      "p_holm": 0.038177490234375,
+      "significant_holm": true
+    },
+    {
+      "a": "C2-ablate-target-heads",
+      "b": "C2-ablate-control-heads",
+      "a_only_correct": 7,
+      "b_only_correct": 62,
+      "p_raw": 4.102799046681871e-12,
+      "p_holm": 3.282239237345497e-11,
+      "significant_holm": true
+    },
+    {
+      "a": "C0-ablate-target-heads",
+      "b": "C0",
+      "a_only_correct": 12,
+      "b_only_correct": 12,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false
+    },
+    {
+      "a": "C0-ablate-control-heads",
+      "b": "C0",
+      "a_only_correct": 6,
+      "b_only_correct": 5,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "significant_holm": false
+    }
+  ],
+  "target_heads": [
+    7,
+    8,
+    12,
+    15
+  ],
+  "control_heads": [
+    0,
+    1,
+    2,
+    11
+  ],
+  "layer": 31
+}

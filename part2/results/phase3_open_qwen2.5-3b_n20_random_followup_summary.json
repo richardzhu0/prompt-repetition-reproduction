@@ -1,0 +1,124 @@
+{
+  "n_questions": 300,
+  "accuracy": {
+    "C0": {
+      "correct": 38,
+      "accuracy": 0.12666666666666668,
+      "ci95": [
+        0.09369172511697449,
+        0.16908203594800147
+      ]
+    },
+    "C2": {
+      "correct": 187,
+      "accuracy": 0.6233333333333333,
+      "ci95": [
+        0.5672673858683439,
+        0.6762805680655479
+      ]
+    },
+    "C2-block-random": {
+      "correct": 79,
+      "accuracy": 0.2633333333333333,
+      "ci95": [
+        0.21671070808563797,
+        0.3159405154466235
+      ]
+    },
+    "C2-block-q1": {
+      "correct": 35,
+      "accuracy": 0.11666666666666667,
+      "ci95": [
+        0.08509263799927805,
+        0.15793399166565264
+      ]
+    },
+    "C2-block-random-seed2": {
+      "correct": 82,
+      "accuracy": 0.2733333333333333,
+      "ci95": [
+        0.22600476318273954,
+        0.3263935917495673
+      ]
+    },
+    "C2-block-random-far": {
+      "correct": 81,
+      "accuracy": 0.27,
+      "ci95": [
+        0.22290322460653214,
+        0.32291275319242624
+      ]
+    }
+  },
+  "share_of_gain_removed": {
+    "C2-block-random": {
+      "share_of_gain_removed": 0.7248322147651007,
+      "ci95": [
+        0.620253164556962,
+        0.8333333333333334
+      ]
+    },
+    "C2-block-q1": {
+      "share_of_gain_removed": 1.0201342281879195,
+      "ci95": [
+        0.94,
+        1.1079136690647482
+      ]
+    },
+    "C2-block-random-seed2": {
+      "share_of_gain_removed": 0.7046979865771813,
+      "ci95": [
+        0.6081081081081081,
+        0.8046922637195122
+      ]
+    },
+    "C2-block-random-far": {
+      "share_of_gain_removed": 0.7114093959731543,
+      "ci95": [
+        0.6084337349397592,
+        0.8209029356528613
+      ]
+    }
+  },
+  "tests": [
+    {
+      "a": "C2-block-random-seed2",
+      "b": "C2",
+      "a_only_correct": 7,
+      "b_only_correct": 112,
+      "p_raw": 1.7958823645979435e-25,
+      "p_holm": 5.3876470937938305e-25,
+      "significant_holm": true
+    },
+    {
+      "a": "C2-block-random-seed2",
+      "b": "C2-block-random",
+      "a_only_correct": 37,
+      "b_only_correct": 34,
+      "p_raw": 0.8125886494061619,
+      "p_holm": 1.0,
+      "significant_holm": false
+    },
+    {
+      "a": "C2-block-random-far",
+      "b": "C2",
+      "a_only_correct": 3,
+      "b_only_correct": 109,
+      "p_raw": 9.022943270855311e-29,
+      "p_holm": 3.6091773083421244e-28,
+      "significant_holm": true
+    },
+    {
+      "a": "C2-block-random-far",
+      "b": "C2-block-random",
+      "a_only_correct": 30,
+      "b_only_correct": 28,
+      "p_raw": 0.8956832138895906,
+      "p_holm": 1.0,
+      "significant_holm": false
+    }
+  ],
+  "seed2_minus_original": 0.010000000000000009,
+  "random_far_verdict": "copy 2 is hurt by holes anywhere in copy 1",
+  "near_tokens_in_random_far": 0
+}

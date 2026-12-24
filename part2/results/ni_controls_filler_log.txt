@@ -1,0 +1,93 @@
+Filler log for experiment_controls.py (gemini-3.6-flash)
+Source text (used as one paragraph, cut at a word boundary to match the query's token count):
+
+Clouds form when warm air rises and cools. As the air climbs, the water vapour it carries condenses onto tiny particles of dust, salt and smoke, and these droplets gather into the soft shapes we see drifting overhead. Some clouds are thin and wispy, stretched across the sky by strong winds at high altitude. Others are thick and heavy, piling upward on summer afternoons until their tops flatten against the stable air above. The colour of a cloud depends on how much light passes through it. Thin clouds look bright because sunlight scatters evenly through them, while dense clouds look grey or dark because little light reaches their base.
+
+Rain begins when droplets inside a cloud collide and merge. A droplet that grows large enough can no longer be held up by rising air, so it falls. In colder clouds, ice crystals grow at the expense of nearby droplets, and these crystals may melt on the way down or reach the ground as snow. Drizzle comes from shallow clouds with small drops, while heavy showers come from tall clouds with strong updrafts. The smell that often follows a summer storm comes partly from oils released by plants and partly from compounds stirred up from dry soil.
+
+Water that reaches the ground takes many paths. Some soaks into the soil and is drawn up by roots. Some runs across the surface into streams, which join rivers, which carry the water back toward the sea. Some sinks deep into the earth and moves slowly through cracks and pores in rock, sometimes for centuries, before it emerges again at a spring. Lakes and wetlands act as resting places along the way, holding water through dry seasons and releasing it gradually.
+
+Sunlight drives the whole cycle. It warms the surface of oceans, lakes and leaves, and water escapes into the air as vapour. Plants add to this by releasing moisture through small pores on their leaves, a process that can cool a forest noticeably on a hot day. Winds then carry the moist air across land and sea, sometimes over great distances, until it rises again over mountains or along the edge of a cooler air mass. There it cools, condenses and forms new clouds, and the cycle continues.
+
+Weather forecasters study these movements closely. They watch how pressure changes across a region, how temperature shifts with height, and how much moisture the air holds. Satellites photograph cloud patterns from above, and radar reveals where rain is falling and how fast it moves. Even with these tools, the atmosphere remains difficult to predict far ahead, because small differences in early conditions can grow into large differences later on.
+
+Gardeners and farmers pay attention to the same signs in simpler ways. A ring around the moon, a sudden drop in wind, or the scent of damp earth can hint that rain is coming. Swallows flying low over a field may be chasing insects that have sunk closer to the ground in humid air. These old observations are not always reliable, but many of them reflect real changes in the air that people noticed long before instruments could measure them.
+
+Fog is simply a cloud that touches the ground. It often forms on clear, calm nights when the land cools quickly and the air just above it chills until its moisture condenses. By mid morning the sun usually warms the ground again, and the fog thins and lifts away.
+
+question_id	query_tokens	filler_words	filler_tokens	difference
+0	170	149	170	+0
+1	170	149	170	+0
+2	170	149	170	+0
+3	170	149	170	+0
+4	170	149	170	+0
+5	170	149	170	+0
+6	170	149	170	+0
+7	170	149	170	+0
+8	170	149	170	+0
+9	170	149	170	+0
+10	170	149	170	+0
+11	170	149	170	+0
+12	170	149	170	+0
+13	170	149	170	+0
+14	170	149	170	+0
+15	170	149	170	+0
+16	170	149	170	+0
+17	170	149	170	+0
+18	170	149	170	+0
+19	170	149	170	+0
+20	171	150	171	+0
+21	170	149	170	+0
+22	170	149	170	+0
+23	170	149	170	+0
+24	170	149	170	+0
+25	170	149	170	+0
+26	170	149	170	+0
+27	170	149	170	+0
+28	170	149	170	+0
+29	170	149	170	+0
+30	170	149	170	+0
+31	170	149	170	+0
+32	170	149	170	+0
+33	170	149	170	+0
+34	170	149	170	+0
+35	170	149	170	+0
+36	170	149	170	+0
+37	170	149	170	+0
+38	170	149	170	+0
+39	170	149	170	+0
+40	170	149	170	+0
+41	170	149	170	+0
+42	170	149	170	+0
+43	170	149	170	+0
+44	170	149	170	+0
+45	170	149	170	+0
+46	170	149	170	+0
+47	170	149	170	+0
+48	170	149	170	+0
+49	170	149	170	+0
+50	170	149	170	+0
+51	170	149	170	+0
+52	170	149	170	+0
+53	170	149	170	+0
+54	170	149	170	+0
+55	170	149	170	+0
+56	170	149	170	+0
+57	170	149	170	+0
+58	170	149	170	+0
+59	170	149	170	+0
+60	170	149	170	+0
+61	170	149	170	+0
+62	170	149	170	+0
+63	170	149	170	+0
+64	171	150	171	+0
+65	170	149	170	+0
+66	170	149	170	+0
+67	170	149	170	+0
+68	170	149	170	+0
+69	170	149	170	+0
+70	170	149	170	+0
+71	170	149	170	+0
+72	170	149	170	+0
+73	170	149	170	+0
+74	170	149	170	+0
